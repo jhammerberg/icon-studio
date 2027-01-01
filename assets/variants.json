@@ -1,0 +1,453 @@
+{
+  "com.system76.CosmicAppLibrary com.system76.CosmicPanelAppButton view-app-grid applications-all preferences-applications preferences-default-applications preferences-startup-applications": {
+    "com.system76.CosmicAppLibrary": "Paper Desk Pacific Glacier Aurora Dusk Ice Denim",
+    "com.system76.CosmicAppLibrary-2": "Blueprint Porcelain Ledger Spectrum Marine Polar Cobalt Pine",
+    "com.system76.CosmicAppLibrary-3": "Graphite Ink Lagoon Ember Cloud Sage Mist",
+    "com.system76.CosmicAppLibrary-4": "Harbor Steel Volt Pool Slate Silver Frost"
+  },
+  "com.system76.CosmicFiles": {
+    "com.system76.CosmicFiles": "Paper Desk",
+    "com.system76.CosmicFiles-2": "Blueprint",
+    "com.system76.CosmicFiles-3": "Graphite",
+    "com.system76.CosmicFiles-4": "Harbor",
+    "com.system76.CosmicFiles-5": "Porcelain Ledger",
+    "com.system76.CosmicFiles-6": "Ink",
+    "com.system76.CosmicFiles-7": "Steel",
+    "com.system76.CosmicFiles-8": "Pacific",
+    "com.system76.CosmicFiles-9": "Glacier Aurora Dusk",
+    "com.system76.CosmicFiles-10": "Spectrum Marine Polar",
+    "com.system76.CosmicFiles-11": "Lagoon Ember",
+    "com.system76.CosmicFiles-12": "Volt Pool",
+    "com.system76.CosmicFiles-13": "Cloud Sage Mist",
+    "com.system76.CosmicFiles-14": "Slate Silver Frost",
+    "com.system76.CosmicFiles-15": "Ice Denim",
+    "com.system76.CosmicFiles-16": "Cobalt Pine"
+  },
+  "org.gnome.SystemMonitor gnome-system-monitor utilities-system-monitor com.system76.CosmicMonitor": {
+    "org.gnome.SystemMonitor": "Paper Desk Pacific",
+    "org.gnome.SystemMonitor-2": "Blueprint Porcelain Ledger",
+    "org.gnome.SystemMonitor-3": "Graphite Ink",
+    "org.gnome.SystemMonitor-4": "Harbor Steel",
+    "org.gnome.SystemMonitor-5": "Glacier Aurora Dusk",
+    "org.gnome.SystemMonitor-6": "Spectrum Marine Polar",
+    "org.gnome.SystemMonitor-7": "Lagoon Ember",
+    "org.gnome.SystemMonitor-8": "Volt Pool",
+    "org.gnome.SystemMonitor-9": "Cloud Sage Mist",
+    "org.gnome.SystemMonitor-10": "Slate Silver Frost",
+    "org.gnome.SystemMonitor-11": "Ice Denim",
+    "org.gnome.SystemMonitor-12": "Cobalt Pine"
+  },
+  "com.system76.CosmicTerm": {
+    "com.system76.CosmicTerm": "Paper Ink Pacific",
+    "com.system76.CosmicTerm-2": "Blueprint Harbor Porcelain Ledger",
+    "com.system76.CosmicTerm-3": "Graphite Desk",
+    "com.system76.CosmicTerm-4": "Steel",
+    "com.system76.CosmicTerm-5": "Glacier Lagoon Volt Aurora Ember Pool Dusk",
+    "com.system76.CosmicTerm-6": "Spectrum Marine Polar",
+    "com.system76.CosmicTerm-7": "Cloud Slate Ice Cobalt Sage Silver Denim Pine Mist Frost"
+  },
+  "com.system76.CosmicSettings com.system76.CosmicInitialSetup": {
+    "com.system76.CosmicSettings": "Paper Blueprint Graphite Desk Porcelain Ink Pacific Ledger",
+    "com.system76.CosmicSettings-2": "Harbor Steel",
+    "com.system76.CosmicSettings-3": "Glacier Lagoon Volt Aurora Ember Pool Dusk",
+    "com.system76.CosmicSettings-4": "Spectrum Marine Polar",
+    "com.system76.CosmicSettings-5": "Cloud Slate Ice Sage Silver Denim Mist Frost",
+    "com.system76.CosmicSettings-6": "Cobalt Pine"
+  },
+  "com.system76.CosmicEdit": {
+    "com.system76.CosmicEdit": "Paper Blueprint Graphite Harbor Desk Porcelain Ink Steel Pacific Ledger",
+    "com.system76.CosmicEdit-2": "Glacier Spectrum Lagoon Volt Aurora Marine Ember Pool Dusk Polar Cloud Slate Ice Cobalt Sage Silver Denim Pine Mist Frost"
+  },
+  "com.system76.CosmicStore": {
+    "com.system76.CosmicStore": "Paper Blueprint Graphite Harbor Desk Porcelain Ink Steel Pacific Ledger",
+    "com.system76.CosmicStore-2": "Glacier Aurora Dusk Ice Denim",
+    "com.system76.CosmicStore-3": "Spectrum Marine Polar Cobalt Pine",
+    "com.system76.CosmicStore-4": "Lagoon Ember Cloud Sage Mist",
+    "com.system76.CosmicStore-5": "Volt Pool Slate Silver Frost"
+  },
+  "com.system76.CosmicPlayer": {
+    "com.system76.CosmicPlayer": "Paper Blueprint Graphite Harbor Desk Porcelain Ink Steel Pacific Ledger",
+    "com.system76.CosmicPlayer-2": "Glacier Spectrum Lagoon Volt Aurora Marine Ember Pool Dusk Polar Cloud Slate Ice Cobalt Sage Silver Denim Pine Mist Frost"
+  },
+  "com.system76.CosmicScreenshot": {
+    "com.system76.CosmicScreenshot": "Paper Blueprint Graphite Harbor Desk Porcelain Ink Steel Pacific Ledger",
+    "com.system76.CosmicScreenshot-2": "Glacier Spectrum Lagoon Volt Aurora Marine Ember Pool Dusk Polar Cloud Slate Ice Cobalt Sage Silver Denim Pine Mist Frost"
+  },
+  "com.system76.CosmicLauncher com.system76.CosmicPanelLauncherButton folder-saved-search folder-search system-search edit-find": {
+    "com.system76.CosmicLauncher": "Paper Desk Pacific",
+    "com.system76.CosmicLauncher-2": "Blueprint Porcelain Ledger",
+    "com.system76.CosmicLauncher-3": "Graphite Ink",
+    "com.system76.CosmicLauncher-4": "Harbor Steel",
+    "com.system76.CosmicLauncher-5": "Glacier Spectrum Lagoon Volt Aurora Marine Ember Pool Dusk Polar Cloud Slate Ice Cobalt Sage Silver Denim Pine Mist Frost"
+  },
+  "com.system76.CosmicWorkspaces com.system76.CosmicAppletWorkspaces com.system76.CosmicPanelWorkspacesButton com.system76.CosmicAppList com.system76.CosmicAppletTiling-symbolic preferences-window-management preferences-workspaces": {
+    "com.system76.CosmicWorkspaces": "all"
+  },
+  "com.system76.CosmicAppletMinimize": {
+    "com.system76.CosmicAppletMinimize": "all"
+  },
+  "com.system76.CosmicAppletStatusArea": {
+    "com.system76.CosmicAppletStatusArea": "all"
+  },
+  "org.gnome.Calculator": {
+    "org.gnome.Calculator": "all"
+  },
+  "org.gnome.DiskUtility": {
+    "org.gnome.DiskUtility": "all"
+  },
+  "user-home": {
+    "user-home": "Paper Desk Pacific",
+    "user-home-2": "Blueprint Porcelain Ledger",
+    "user-home-3": "Graphite Ink",
+    "user-home-4": "Harbor Steel",
+    "user-home-5": "Glacier Aurora Dusk Ice Denim",
+    "user-home-6": "Spectrum Marine Polar Cobalt Pine",
+    "user-home-7": "Lagoon Ember Cloud Sage Mist",
+    "user-home-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder-documents": {
+    "folder-documents": "Paper Desk Pacific",
+    "folder-documents-2": "Blueprint Porcelain Ledger",
+    "folder-documents-3": "Graphite Ink",
+    "folder-documents-4": "Harbor Steel",
+    "folder-documents-5": "Glacier Aurora Dusk Ice Denim",
+    "folder-documents-6": "Spectrum Marine Polar Cobalt Pine",
+    "folder-documents-7": "Lagoon Ember Cloud Sage Mist",
+    "folder-documents-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder-download folder-downloads": {
+    "folder-download": "Paper Desk Pacific",
+    "folder-download-2": "Blueprint Porcelain Ledger",
+    "folder-download-3": "Graphite Ink",
+    "folder-download-4": "Harbor Steel",
+    "folder-download-5": "Glacier Aurora Dusk Ice Denim",
+    "folder-download-6": "Spectrum Marine Polar Cobalt Pine",
+    "folder-download-7": "Lagoon Ember Cloud Sage Mist",
+    "folder-download-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder-music": {
+    "folder-music": "Paper Desk Pacific",
+    "folder-music-2": "Blueprint Porcelain Ledger",
+    "folder-music-3": "Graphite Ink",
+    "folder-music-4": "Harbor Steel",
+    "folder-music-5": "Glacier Aurora Dusk Ice Denim",
+    "folder-music-6": "Spectrum Marine Polar Cobalt Pine",
+    "folder-music-7": "Lagoon Ember Cloud Sage Mist",
+    "folder-music-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder-pictures": {
+    "folder-pictures": "Paper Desk Pacific",
+    "folder-pictures-2": "Blueprint Porcelain Ledger",
+    "folder-pictures-3": "Graphite Ink",
+    "folder-pictures-4": "Harbor Steel",
+    "folder-pictures-5": "Glacier Aurora Dusk Ice Denim",
+    "folder-pictures-6": "Spectrum Marine Polar Cobalt Pine",
+    "folder-pictures-7": "Lagoon Ember Cloud Sage Mist",
+    "folder-pictures-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder-publicshare": {
+    "folder-publicshare": "Paper Desk Pacific",
+    "folder-publicshare-2": "Blueprint Porcelain Ledger",
+    "folder-publicshare-3": "Graphite Ink",
+    "folder-publicshare-4": "Harbor Steel",
+    "folder-publicshare-5": "Glacier Aurora Dusk Ice Denim",
+    "folder-publicshare-6": "Spectrum Marine Polar Cobalt Pine",
+    "folder-publicshare-7": "Lagoon Ember Cloud Sage Mist",
+    "folder-publicshare-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder-templates": {
+    "folder-templates": "Paper Desk Pacific",
+    "folder-templates-2": "Blueprint Porcelain Ledger",
+    "folder-templates-3": "Graphite Ink",
+    "folder-templates-4": "Harbor Steel",
+    "folder-templates-5": "Glacier Aurora Dusk Ice Denim",
+    "folder-templates-6": "Spectrum Marine Polar Cobalt Pine",
+    "folder-templates-7": "Lagoon Ember Cloud Sage Mist",
+    "folder-templates-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder-videos": {
+    "folder-videos": "Paper Desk Pacific",
+    "folder-videos-2": "Blueprint Porcelain Ledger",
+    "folder-videos-3": "Graphite Ink",
+    "folder-videos-4": "Harbor Steel",
+    "folder-videos-5": "Glacier Aurora Dusk Ice Denim",
+    "folder-videos-6": "Spectrum Marine Polar Cobalt Pine",
+    "folder-videos-7": "Lagoon Ember Cloud Sage Mist",
+    "folder-videos-8": "Volt Pool Slate Silver Frost"
+  },
+  "user-desktop folder-desktop": {
+    "user-desktop": "Paper Desk Pacific",
+    "user-desktop-2": "Blueprint Porcelain Ledger",
+    "user-desktop-3": "Graphite Ink",
+    "user-desktop-4": "Harbor Steel",
+    "user-desktop-5": "Glacier Aurora Dusk Ice Denim",
+    "user-desktop-6": "Spectrum Marine Polar Cobalt Pine",
+    "user-desktop-7": "Lagoon Ember Cloud Sage Mist",
+    "user-desktop-8": "Volt Pool Slate Silver Frost"
+  },
+  "folder inode-directory folder-remote": {
+    "com.system76.CosmicFiles": "Paper Desk Pacific",
+    "com.system76.CosmicFiles-5": "Blueprint Porcelain Ledger",
+    "com.system76.CosmicFiles-3": "Graphite Ink",
+    "com.system76.CosmicFiles-7": "Harbor Steel",
+    "com.system76.CosmicFiles-9": "Glacier Aurora Dusk",
+    "folder-6": "Spectrum Marine Polar",
+    "com.system76.CosmicFiles-11": "Lagoon Ember",
+    "folder-8": "Volt Pool",
+    "com.system76.CosmicFiles-13": "Cloud Sage Mist",
+    "folder-10": "Slate Silver Frost",
+    "com.system76.CosmicFiles-15": "Ice Denim",
+    "folder-12": "Cobalt Pine"
+  },
+  "folder-open folder-visiting": {
+    "com.system76.CosmicFiles-8": "Paper Desk Pacific",
+    "com.system76.CosmicFiles-2": "Blueprint Porcelain Ledger",
+    "com.system76.CosmicFiles-6": "Graphite Ink",
+    "com.system76.CosmicFiles-4": "Harbor Steel",
+    "folder-open-5": "Glacier Aurora Dusk",
+    "com.system76.CosmicFiles-10": "Spectrum Marine Polar",
+    "folder-open-7": "Lagoon Ember",
+    "com.system76.CosmicFiles-12": "Volt Pool",
+    "folder-open-9": "Cloud Sage Mist",
+    "com.system76.CosmicFiles-14": "Slate Silver Frost",
+    "folder-open-11": "Ice Denim",
+    "com.system76.CosmicFiles-16": "Cobalt Pine"
+  },
+  "user-trash user-trash-full": {
+    "user-trash": "all"
+  },
+  "text-x-generic text-plain": {
+    "text-x-generic": "all"
+  },
+  "image-x-generic": {
+    "image-x-generic": "all"
+  },
+  "audio-x-generic": {
+    "audio-x-generic": "all"
+  },
+  "video-x-generic": {
+    "video-x-generic": "all"
+  },
+  "application-zip package-x-generic": {
+    "application-zip": "all"
+  },
+  "system-shutdown-symbolic system-power-off-symbolic com.system76.CosmicAppletPower-symbolic": {
+    "system-shutdown-symbolic": "all"
+  },
+  "audio-volume-muted-symbolic": {
+    "audio-volume-muted-symbolic": "all"
+  },
+  "audio-volume-low-symbolic": {
+    "audio-volume-low-symbolic": "all"
+  },
+  "audio-volume-medium-symbolic com.system76.CosmicAppletAudio-symbolic": {
+    "audio-volume-medium-symbolic": "all"
+  },
+  "audio-volume-high-symbolic audio-volume-overamplified-symbolic preferences-sound": {
+    "audio-volume-high-symbolic": "all"
+  },
+  "bluetooth-active-symbolic cosmic-applet-bluetooth-active-symbolic bluetooth-symbolic com.system76.CosmicAppletBluetooth-symbolic preferences-bluetooth": {
+    "bluetooth-active-symbolic": "all"
+  },
+  "bluetooth-disabled-symbolic cosmic-applet-bluetooth-disabled-symbolic": {
+    "bluetooth-disabled-symbolic": "all"
+  },
+  "network-wireless-signal-none-symbolic": {
+    "network-wireless-signal-none-symbolic": "all"
+  },
+  "network-wireless-signal-weak-symbolic": {
+    "network-wireless-signal-weak-symbolic": "all"
+  },
+  "network-wireless-signal-ok-symbolic": {
+    "network-wireless-signal-ok-symbolic": "all"
+  },
+  "network-wireless-signal-good-symbolic": {
+    "network-wireless-signal-good-symbolic": "all"
+  },
+  "network-wireless-signal-excellent-symbolic com.system76.CosmicAppletNetwork-symbolic preferences-network-and-wireless preferences-wireless": {
+    "network-wireless-signal-excellent-symbolic": "all"
+  },
+  "network-wireless-disabled-symbolic": {
+    "network-wireless-disabled-symbolic": "all"
+  },
+  "notification-symbolic cosmic-applet-notification-symbolic com.system76.CosmicAppletNotifications-symbolic": {
+    "notification-symbolic": "all"
+  },
+  "notification-disabled-symbolic cosmic-applet-notification-disabled-symbolic": {
+    "notification-disabled-symbolic": "all"
+  },
+  "notification-new-symbolic cosmic-applet-notification-new-symbolic": {
+    "notification-new-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-0-charging-symbolic battery-level-0-charging-symbolic": {
+    "cosmic-applet-battery-level-0-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-0-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-0-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-0-limited-symbolic": {
+    "cosmic-applet-battery-level-0-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-0-symbolic battery-level-0-symbolic": {
+    "cosmic-applet-battery-level-0-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-10-charging-symbolic battery-level-10-charging-symbolic": {
+    "cosmic-applet-battery-level-10-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-10-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-10-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-10-limited-symbolic": {
+    "cosmic-applet-battery-level-10-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-10-symbolic battery-level-10-symbolic": {
+    "cosmic-applet-battery-level-10-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-100-charging-symbolic battery-level-100-charging-symbolic": {
+    "cosmic-applet-battery-level-100-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-100-symbolic battery-level-100-symbolic": {
+    "cosmic-applet-battery-level-100-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-20-charging-symbolic battery-level-20-charging-symbolic": {
+    "cosmic-applet-battery-level-20-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-20-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-20-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-20-limited-symbolic": {
+    "cosmic-applet-battery-level-20-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-20-symbolic battery-level-20-symbolic": {
+    "cosmic-applet-battery-level-20-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-35-charging-symbolic": {
+    "cosmic-applet-battery-level-35-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-35-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-35-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-35-limited-symbolic": {
+    "cosmic-applet-battery-level-35-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-35-symbolic": {
+    "cosmic-applet-battery-level-35-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-5-charging-symbolic": {
+    "cosmic-applet-battery-level-5-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-5-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-5-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-5-limited-symbolic": {
+    "cosmic-applet-battery-level-5-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-5-symbolic": {
+    "cosmic-applet-battery-level-5-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-50-charging-symbolic battery-level-50-charging-symbolic": {
+    "cosmic-applet-battery-level-50-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-50-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-50-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-50-limited-symbolic": {
+    "cosmic-applet-battery-level-50-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-50-symbolic battery-level-50-symbolic": {
+    "cosmic-applet-battery-level-50-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-65-charging-symbolic": {
+    "cosmic-applet-battery-level-65-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-65-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-65-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-65-limited-symbolic": {
+    "cosmic-applet-battery-level-65-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-65-symbolic": {
+    "cosmic-applet-battery-level-65-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-80-charging-symbolic battery-level-80-charging-symbolic": {
+    "cosmic-applet-battery-level-80-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-80-limited-charging-symbolic": {
+    "cosmic-applet-battery-level-80-limited-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-80-limited-symbolic": {
+    "cosmic-applet-battery-level-80-limited-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-80-symbolic battery-level-80-symbolic battery-symbolic com.system76.CosmicAppletBattery-symbolic preferences-power-and-battery": {
+    "cosmic-applet-battery-level-80-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-90-charging-symbolic battery-level-90-charging-symbolic": {
+    "cosmic-applet-battery-level-90-charging-symbolic": "all"
+  },
+  "cosmic-applet-battery-level-90-symbolic battery-level-90-symbolic": {
+    "cosmic-applet-battery-level-90-symbolic": "all"
+  },
+  "battery-level-30-symbolic": {
+    "battery-level-30-symbolic": "all"
+  },
+  "battery-level-30-charging-symbolic": {
+    "battery-level-30-charging-symbolic": "all"
+  },
+  "battery-level-40-symbolic": {
+    "battery-level-40-symbolic": "all"
+  },
+  "battery-level-40-charging-symbolic": {
+    "battery-level-40-charging-symbolic": "all"
+  },
+  "battery-level-60-symbolic": {
+    "battery-level-60-symbolic": "all"
+  },
+  "battery-level-60-charging-symbolic": {
+    "battery-level-60-charging-symbolic": "all"
+  },
+  "battery-level-70-symbolic": {
+    "battery-level-70-symbolic": "all"
+  },
+  "battery-level-70-charging-symbolic": {
+    "battery-level-70-charging-symbolic": "all"
+  },
+  "com.system76.CosmicAppletTime-symbolic preferences-date-and-time preferences-time-and-language": {
+    "com.system76.CosmicAppletTime-symbolic": "all"
+  },
+  "com.system76.CosmicAppletInputSources-symbolic input-keyboard-symbolic preferences-desktop-keyboard preferences-input-devices": {
+    "com.system76.CosmicAppletInputSources-symbolic": "all"
+  },
+  "preferences-about": {
+    "preferences-about": "all"
+  },
+  "preferences-appearance": {
+    "preferences-appearance": "Paper Desk Pacific Glacier Aurora Dusk Ice Denim",
+    "preferences-appearance-2": "Blueprint Porcelain Ledger Spectrum Marine Polar Cobalt Pine",
+    "preferences-appearance-3": "Graphite Ink Lagoon Ember Cloud Sage Mist",
+    "preferences-appearance-4": "Harbor Steel Volt Pool Slate Silver Frost"
+  },
+  "preferences-desktop preferences-displays preferences-desktop-wallpaper preferences-x11-applications-compatibility": {
+    "preferences-desktop": "all"
+  },
+  "preferences-desktop-accessibility preferences-desktop-accessibility-symbolic preferences-users preferences-system-and-accounts": {
+    "preferences-desktop-accessibility": "all"
+  },
+  "preferences-dock preferences-panel": {
+    "preferences-dock": "all"
+  },
+  "preferences-mouse": {
+    "preferences-mouse": "all"
+  },
+  "preferences-touchpad": {
+    "preferences-touchpad": "all"
+  },
+  "preferences-vpn": {
+    "preferences-vpn": "all"
+  },
+  "preferences-region-and-language": {
+    "preferences-region-and-language": "all"
+  },
+  "preferences-wired": {
+    "preferences-wired": "all"
+  }
+}

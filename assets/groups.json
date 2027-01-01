@@ -1,0 +1,667 @@
+{
+  "com.system76.CosmicAppLibrary": {
+    "label": "App library",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicAppLibrary.svg",
+      "scalable/apps/applications-all.svg",
+      "scalable/apps/com.system76.CosmicPanelAppButton.svg",
+      "scalable/apps/view-app-grid.svg"
+    ],
+    "dock": true
+  },
+  "system-shutdown-symbolic": {
+    "label": "Power",
+    "category": "Panel",
+    "files": [
+      "scalable/status/system-shutdown-symbolic.svg",
+      "scalable/status/com.system76.CosmicAppletPower-symbolic.svg",
+      "scalable/status/system-power-off-symbolic.svg"
+    ],
+    "dock": true
+  },
+  "com.system76.CosmicFiles": {
+    "label": "Files",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicFiles.svg"
+    ],
+    "dock": true
+  },
+  "org.gnome.SystemMonitor": {
+    "label": "System Monitor",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/org.gnome.SystemMonitor.svg",
+      "scalable/apps/com.system76.CosmicMonitor.svg",
+      "scalable/apps/gnome-system-monitor.svg",
+      "scalable/apps/utilities-system-monitor.svg"
+    ],
+    "dock": true
+  },
+  "com.system76.CosmicTerm": {
+    "label": "Terminal",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicTerm.svg"
+    ],
+    "dock": true
+  },
+  "com.system76.CosmicSettings": {
+    "label": "Settings",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicSettings.svg"
+    ],
+    "dock": true
+  },
+  "com.system76.CosmicLauncher": {
+    "label": "Launcher",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicLauncher.svg",
+      "scalable/apps/com.system76.CosmicPanelLauncherButton.svg"
+    ],
+    "dock": true
+  },
+  "audio-volume-medium-symbolic": {
+    "label": "Sound",
+    "category": "Panel",
+    "files": [
+      "scalable/status/audio-volume-medium-symbolic.svg",
+      "scalable/status/audio-volume-high-symbolic.svg",
+      "scalable/status/audio-volume-low-symbolic.svg",
+      "scalable/status/audio-volume-muted-symbolic.svg",
+      "scalable/status/audio-volume-overamplified-symbolic.svg",
+      "scalable/status/com.system76.CosmicAppletAudio-symbolic.svg"
+    ],
+    "dock": true
+  },
+  "cosmic-applet-bluetooth-active-symbolic": {
+    "label": "Bluetooth",
+    "category": "Panel",
+    "files": [
+      "scalable/status/cosmic-applet-bluetooth-active-symbolic.svg",
+      "scalable/status/bluetooth-active-symbolic.svg",
+      "scalable/status/bluetooth-disabled-symbolic.svg",
+      "scalable/status/bluetooth-symbolic.svg",
+      "scalable/status/com.system76.CosmicAppletBluetooth-symbolic.svg",
+      "scalable/status/cosmic-applet-bluetooth-disabled-symbolic.svg"
+    ],
+    "dock": true
+  },
+  "network-wireless-signal-good-symbolic": {
+    "label": "Wi-Fi",
+    "category": "Panel",
+    "files": [
+      "scalable/status/network-wireless-signal-good-symbolic.svg",
+      "scalable/status/com.system76.CosmicAppletNetwork-symbolic.svg",
+      "scalable/status/network-wireless-disabled-symbolic.svg",
+      "scalable/status/network-wireless-signal-excellent-symbolic.svg",
+      "scalable/status/network-wireless-signal-none-symbolic.svg",
+      "scalable/status/network-wireless-signal-ok-symbolic.svg",
+      "scalable/status/network-wireless-signal-weak-symbolic.svg"
+    ],
+    "dock": true
+  },
+  "cosmic-applet-battery-level-80-symbolic": {
+    "label": "Battery",
+    "category": "Panel",
+    "files": [
+      "scalable/status/cosmic-applet-battery-level-80-symbolic.svg",
+      "scalable/status/battery-level-0-charging-symbolic.svg",
+      "scalable/status/battery-level-0-symbolic.svg",
+      "scalable/status/battery-level-10-charging-symbolic.svg",
+      "scalable/status/battery-level-10-symbolic.svg",
+      "scalable/status/battery-level-100-charging-symbolic.svg",
+      "scalable/status/battery-level-100-symbolic.svg",
+      "scalable/status/battery-level-20-charging-symbolic.svg",
+      "scalable/status/battery-level-20-symbolic.svg",
+      "scalable/status/battery-level-30-charging-symbolic.svg",
+      "scalable/status/battery-level-30-symbolic.svg",
+      "scalable/status/battery-level-40-charging-symbolic.svg",
+      "scalable/status/battery-level-40-symbolic.svg",
+      "scalable/status/battery-level-50-charging-symbolic.svg",
+      "scalable/status/battery-level-50-symbolic.svg",
+      "scalable/status/battery-level-60-charging-symbolic.svg",
+      "scalable/status/battery-level-60-symbolic.svg",
+      "scalable/status/battery-level-70-charging-symbolic.svg",
+      "scalable/status/battery-level-70-symbolic.svg",
+      "scalable/status/battery-level-80-charging-symbolic.svg",
+      "scalable/status/battery-level-80-symbolic.svg",
+      "scalable/status/battery-level-90-charging-symbolic.svg",
+      "scalable/status/battery-level-90-symbolic.svg",
+      "scalable/status/battery-symbolic.svg",
+      "scalable/status/com.system76.CosmicAppletBattery-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-0-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-0-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-0-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-0-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-10-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-10-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-10-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-10-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-100-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-100-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-20-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-20-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-20-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-20-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-35-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-35-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-35-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-35-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-5-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-5-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-5-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-5-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-50-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-50-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-50-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-50-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-65-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-65-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-65-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-65-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-80-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-80-limited-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-80-limited-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-90-charging-symbolic.svg",
+      "scalable/status/cosmic-applet-battery-level-90-symbolic.svg"
+    ],
+    "dock": true
+  },
+  "cosmic-applet-notification-symbolic": {
+    "label": "Notifications",
+    "category": "Panel",
+    "files": [
+      "scalable/status/cosmic-applet-notification-symbolic.svg",
+      "scalable/status/com.system76.CosmicAppletNotifications-symbolic.svg",
+      "scalable/status/cosmic-applet-notification-disabled-symbolic.svg",
+      "scalable/status/cosmic-applet-notification-new-symbolic.svg",
+      "scalable/status/notification-disabled-symbolic.svg",
+      "scalable/status/notification-new-symbolic.svg",
+      "scalable/status/notification-symbolic.svg"
+    ],
+    "dock": true
+  },
+  "folder": {
+    "label": "Folder",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder.svg",
+      "scalable/places/inode-directory.svg"
+    ]
+  },
+  "folder-open": {
+    "label": "Open folder",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-open.svg",
+      "scalable/places/folder-visiting.svg"
+    ]
+  },
+  "folder-download": {
+    "label": "Downloads",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-download.svg",
+      "scalable/places/folder-downloads.svg"
+    ]
+  },
+  "folder-search": {
+    "label": "Search folder",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-search.svg",
+      "scalable/places/folder-saved-search.svg"
+    ]
+  },
+  "system-search": {
+    "label": "Search",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/system-search.svg"
+    ]
+  },
+  "user-home": {
+    "label": "Home",
+    "category": "Folders",
+    "files": [
+      "scalable/places/user-home.svg"
+    ]
+  },
+  "user-desktop": {
+    "label": "Desktop",
+    "category": "Folders",
+    "files": [
+      "scalable/places/user-desktop.svg",
+      "scalable/places/folder-desktop.svg"
+    ]
+  },
+  "com.system76.CosmicWorkspaces": {
+    "label": "Workspaces",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicWorkspaces.svg",
+      "scalable/apps/com.system76.CosmicAppletWorkspaces.svg",
+      "scalable/apps/com.system76.CosmicPanelWorkspacesButton.svg"
+    ]
+  },
+  "application-zip": {
+    "label": "Archives",
+    "category": "File types",
+    "files": [
+      "scalable/mimetypes/application-zip.svg",
+      "scalable/mimetypes/package-x-generic.svg"
+    ]
+  },
+  "audio-x-generic": {
+    "label": "Audio files",
+    "category": "File types",
+    "files": [
+      "scalable/mimetypes/audio-x-generic.svg"
+    ]
+  },
+  "com.system76.CosmicAppList": {
+    "label": "App list",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicAppList.svg"
+    ]
+  },
+  "com.system76.CosmicAppletInputSources-symbolic": {
+    "label": "Input sources",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicAppletInputSources-symbolic.svg",
+      "scalable/apps/input-keyboard-symbolic.svg"
+    ]
+  },
+  "com.system76.CosmicAppletMinimize": {
+    "label": "Minimize",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicAppletMinimize.svg"
+    ]
+  },
+  "com.system76.CosmicAppletStatusArea": {
+    "label": "Status area",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicAppletStatusArea.svg"
+    ]
+  },
+  "com.system76.CosmicAppletTiling-symbolic": {
+    "label": "Tiling",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicAppletTiling-symbolic.svg"
+    ]
+  },
+  "com.system76.CosmicAppletTime-symbolic": {
+    "label": "Time",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicAppletTime-symbolic.svg"
+    ]
+  },
+  "com.system76.CosmicEdit": {
+    "label": "Text Editor",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicEdit.svg"
+    ]
+  },
+  "com.system76.CosmicInitialSetup": {
+    "label": "Initial setup",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicInitialSetup.svg"
+    ]
+  },
+  "com.system76.CosmicPlayer": {
+    "label": "Media Player",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicPlayer.svg"
+    ]
+  },
+  "com.system76.CosmicScreenshot": {
+    "label": "Screenshot",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicScreenshot.svg"
+    ]
+  },
+  "com.system76.CosmicStore": {
+    "label": "Store",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/com.system76.CosmicStore.svg"
+    ]
+  },
+  "edit-find": {
+    "label": "Edit find",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/edit-find.svg"
+    ]
+  },
+  "folder-documents": {
+    "label": "Documents",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-documents.svg"
+    ]
+  },
+  "folder-music": {
+    "label": "Music",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-music.svg"
+    ]
+  },
+  "folder-pictures": {
+    "label": "Pictures",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-pictures.svg"
+    ]
+  },
+  "folder-publicshare": {
+    "label": "Publicshare",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-publicshare.svg"
+    ]
+  },
+  "folder-remote": {
+    "label": "Remote",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-remote.svg"
+    ]
+  },
+  "folder-templates": {
+    "label": "Templates",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-templates.svg"
+    ]
+  },
+  "folder-videos": {
+    "label": "Videos",
+    "category": "Folders",
+    "files": [
+      "scalable/places/folder-videos.svg"
+    ]
+  },
+  "image-x-generic": {
+    "label": "Image files",
+    "category": "File types",
+    "files": [
+      "scalable/mimetypes/image-x-generic.svg"
+    ]
+  },
+  "org.gnome.Calculator": {
+    "label": "Calculator",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/org.gnome.Calculator.svg"
+    ]
+  },
+  "org.gnome.DiskUtility": {
+    "label": "Disks",
+    "category": "Applications",
+    "files": [
+      "scalable/apps/org.gnome.DiskUtility.svg"
+    ]
+  },
+  "preferences-about": {
+    "label": "About",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-about.svg"
+    ]
+  },
+  "preferences-appearance": {
+    "label": "Appearance",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-appearance.svg"
+    ]
+  },
+  "preferences-applications": {
+    "label": "Applications",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-applications.svg"
+    ]
+  },
+  "preferences-bluetooth": {
+    "label": "Bluetooth",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-bluetooth.svg"
+    ]
+  },
+  "preferences-date-and-time": {
+    "label": "Date and time",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-date-and-time.svg"
+    ]
+  },
+  "preferences-default-applications": {
+    "label": "Default applications",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-default-applications.svg"
+    ]
+  },
+  "preferences-desktop": {
+    "label": "Desktop",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-desktop.svg"
+    ]
+  },
+  "preferences-desktop-accessibility": {
+    "label": "Desktop accessibility",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-desktop-accessibility.svg"
+    ]
+  },
+  "preferences-desktop-accessibility-symbolic": {
+    "label": "Desktop accessibility",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-desktop-accessibility-symbolic.svg"
+    ]
+  },
+  "preferences-desktop-keyboard": {
+    "label": "Desktop keyboard",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-desktop-keyboard.svg"
+    ]
+  },
+  "preferences-desktop-wallpaper": {
+    "label": "Desktop wallpaper",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-desktop-wallpaper.svg"
+    ]
+  },
+  "preferences-displays": {
+    "label": "Displays",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-displays.svg"
+    ]
+  },
+  "preferences-dock": {
+    "label": "Dock",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-dock.svg"
+    ]
+  },
+  "preferences-input-devices": {
+    "label": "Input devices",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-input-devices.svg"
+    ]
+  },
+  "preferences-mouse": {
+    "label": "Mouse",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-mouse.svg"
+    ]
+  },
+  "preferences-network-and-wireless": {
+    "label": "Network and wireless",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-network-and-wireless.svg"
+    ]
+  },
+  "preferences-panel": {
+    "label": "Panel",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-panel.svg"
+    ]
+  },
+  "preferences-power-and-battery": {
+    "label": "Power and battery",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-power-and-battery.svg"
+    ]
+  },
+  "preferences-region-and-language": {
+    "label": "Region and language",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-region-and-language.svg"
+    ]
+  },
+  "preferences-sound": {
+    "label": "Sound",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-sound.svg"
+    ]
+  },
+  "preferences-startup-applications": {
+    "label": "Startup applications",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-startup-applications.svg"
+    ]
+  },
+  "preferences-system-and-accounts": {
+    "label": "System and accounts",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-system-and-accounts.svg"
+    ]
+  },
+  "preferences-time-and-language": {
+    "label": "Time and language",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-time-and-language.svg"
+    ]
+  },
+  "preferences-touchpad": {
+    "label": "Touchpad",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-touchpad.svg"
+    ]
+  },
+  "preferences-users": {
+    "label": "Users",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-users.svg"
+    ]
+  },
+  "preferences-vpn": {
+    "label": "Vpn",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-vpn.svg"
+    ]
+  },
+  "preferences-window-management": {
+    "label": "Window management",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-window-management.svg"
+    ]
+  },
+  "preferences-wired": {
+    "label": "Wired",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-wired.svg"
+    ]
+  },
+  "preferences-wireless": {
+    "label": "Wireless",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-wireless.svg"
+    ]
+  },
+  "preferences-workspaces": {
+    "label": "Workspaces",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-workspaces.svg"
+    ]
+  },
+  "preferences-x11-applications-compatibility": {
+    "label": "X11 applications compatibility",
+    "category": "Preferences",
+    "files": [
+      "scalable/categories/preferences-x11-applications-compatibility.svg"
+    ]
+  },
+  "text-plain": {
+    "label": "Text files",
+    "category": "File types",
+    "files": [
+      "scalable/mimetypes/text-plain.svg",
+      "scalable/mimetypes/text-x-generic.svg"
+    ]
+  },
+  "user-trash": {
+    "label": "Trash",
+    "category": "Folders",
+    "files": [
+      "scalable/places/user-trash.svg"
+    ]
+  },
+  "user-trash-full": {
+    "label": "User trash full",
+    "category": "Folders",
+    "files": [
+      "scalable/places/user-trash-full.svg"
+    ]
+  },
+  "video-x-generic": {
+    "label": "Video files",
+    "category": "File types",
+    "files": [
+      "scalable/mimetypes/video-x-generic.svg"
+    ]
+  }
+}

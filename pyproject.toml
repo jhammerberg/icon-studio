@@ -1,0 +1,12 @@
+[project]
+name = "icon-studio"
+version = "0.1.0"
+description = "A local editor for mixing and installing COSMIC icon themes"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 96

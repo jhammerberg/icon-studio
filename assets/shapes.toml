@@ -1,0 +1,2199 @@
+# SVG fragments. Numbered placeholders refer to the columns in palettes.json.
+
+"com.system76.CosmicAppLibrary" = '''
+<rect x="2" y="2" width="8" height="8" rx="1" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="1" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="1" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="1" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="1" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="1" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="1" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="1" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="1" fill="{4}"/>
+'''
+
+"com.system76.CosmicAppLibrary-2" = '''
+<rect x="2" y="2" width="8" height="8" rx="0" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="0" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="0" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="0" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="0" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="0" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="0" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="0" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="0" fill="{4}"/>
+'''
+
+"com.system76.CosmicAppLibrary-3" = '''
+<rect x="2" y="2" width="8" height="8" rx="2" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="2" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="2" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="2" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="2" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="2" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="2" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="2" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="2" fill="{4}"/>
+'''
+
+"com.system76.CosmicAppLibrary-4" = '''
+<rect x="2" y="2" width="8" height="8" rx="0.5" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="0.5" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="0.5" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="0.5" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="0.5" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="0.5" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="0.5" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="0.5" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="0.5" fill="{4}"/>
+'''
+
+"com.system76.CosmicFiles" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V25H1Z" />
+<path fill="{0}" d="M5 10H32L28 28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H28V25H2Z" />
+<path fill="{0}" d="M5 10H32L28 28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-5" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-6" = '''
+<path fill="{1}" d="M2 5H11V7H28V25H2Z" />
+<path fill="{0}" d="M5 10H32L28 28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-7" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-8" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M5 10H32L28 28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-9" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{1}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{1}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<path fill="{7}" d="M1 10H31V14H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-10" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{2}"/>
+<path fill="{3}" d="M5 11H32L28 28H1Z" />
+<path fill="{6}" d="M5 11H32L30.8 16H3.8Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-11" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{0}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<path fill="{7}" d="M1 10H31V14H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-12" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{3}"/>
+<path fill="{2}" d="M5 11H32L28 28H1Z" />
+<path fill="{7}" d="M5 11H32L30.8 16H3.8Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-13" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{7}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-14" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{7}"/>
+<path fill="{2}" d="M5 11H32L28 28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-15" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{7}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{7}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"com.system76.CosmicFiles-16" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{6}"/>
+<path fill="{3}" d="M5 11H32L28 28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"org.gnome.SystemMonitor" = '''
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{6}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{0}"/>
+<path fill="{6}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+<path d="M3 16H9L13 9L18 21L22 13H29" fill="none" stroke="{1}" stroke-width="2.1"/>
+'''
+
+"org.gnome.SystemMonitor-2" = '''
+<rect x="1" y="3" width="30" height="26" rx="1" fill="{7}"/>
+<g transform="translate(4 3) scale(0.76)">
+<rect x="2" y="19" width="5.4" height="10" rx="0.6" fill="{0}"/>
+<rect x="9" y="9" width="5.4" height="20" rx="0.6" fill="{0}"/>
+<rect x="16" y="14" width="5.4" height="15" rx="0.6" fill="{0}"/>
+<rect x="23" y="3" width="5.4" height="26" rx="0.6" fill="{0}"/>
+</g>
+'''
+
+"org.gnome.SystemMonitor-3" = '''
+<rect x="2" y="19" width="5.4" height="10" rx="0.6" fill="{6}"/>
+<rect x="9" y="9" width="5.4" height="20" rx="0.6" fill="{6}"/>
+<rect x="16" y="14" width="5.4" height="15" rx="0.6" fill="{6}"/>
+<rect x="23" y="3" width="5.4" height="26" rx="0.6" fill="{6}"/>
+<rect x="2" y="28" width="27" height="2" rx="0" fill="{7}"/>
+'''
+
+"org.gnome.SystemMonitor-4" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{7}"/>
+<path d="M3 16H9L13 9L18 21L22 13H29" fill="none" stroke="{8}" stroke-width="2.4"/>
+'''
+
+"org.gnome.SystemMonitor-5" = '''
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{0}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{8}"/>
+<path fill="{0}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+<path d="M3 17H9L13 9L18 23L22 14H29" fill="none" stroke="{2}" stroke-width="2.5"/>
+<circle cx="22" cy="14" r="2" fill="{1}"/>
+'''
+
+"org.gnome.SystemMonitor-6" = '''
+<rect x="2" y="18" width="5.4" height="11" rx="0.4" fill="{3}"/>
+<rect x="9" y="8" width="5.4" height="21" rx="0.4" fill="{2}"/>
+<rect x="16" y="13" width="5.4" height="16" rx="0.4" fill="{1}"/>
+<rect x="23" y="3" width="5.4" height="26" rx="0.4" fill="{0}"/>
+'''
+
+"org.gnome.SystemMonitor-7" = '''
+<rect x="1" y="3" width="30" height="26" rx="1" fill="{8}"/>
+<rect x="1" y="3" width="30" height="5" rx="0" fill="{0}"/>
+<path d="M3 17H9L13 9L18 23L22 14H29" fill="none" stroke="{3}" stroke-width="2.6"/>
+'''
+
+"org.gnome.SystemMonitor-8" = '''
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{6}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{8}"/>
+<path fill="{6}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+<g transform="translate(4 5) scale(0.64)">
+<rect x="2" y="18" width="5.4" height="11" rx="0.4" fill="{9}"/>
+<rect x="9" y="8" width="5.4" height="21" rx="0.4" fill="{3}"/>
+<rect x="16" y="13" width="5.4" height="16" rx="0.4" fill="{0}"/>
+<rect x="23" y="3" width="5.4" height="26" rx="0.4" fill="{1}"/>
+</g>
+'''
+
+"org.gnome.SystemMonitor-9" = '''
+<rect x="1" y="3" width="30" height="26" rx="2" fill="{3}"/>
+<path d="M3 17H9L13 9L18 23L22 14H29" fill="none" stroke="{8}" stroke-width="2.8"/>
+'''
+
+"org.gnome.SystemMonitor-10" = '''
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{6}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{8}"/>
+<path fill="{6}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+<g transform="translate(4 5) scale(0.64)">
+<rect x="2" y="19" width="5.4" height="10" rx="0.6" fill="{1}"/>
+<rect x="9" y="9" width="5.4" height="20" rx="0.6" fill="{1}"/>
+<rect x="16" y="14" width="5.4" height="15" rx="0.6" fill="{1}"/>
+<rect x="23" y="3" width="5.4" height="26" rx="0.6" fill="{1}"/>
+</g>
+'''
+
+"org.gnome.SystemMonitor-11" = '''
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{6}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{2}"/>
+<path fill="{6}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+<path d="M3 17H9L13 9L18 23L22 14H29" fill="none" stroke="{8}" stroke-width="2.3"/>
+'''
+
+"org.gnome.SystemMonitor-12" = '''
+<rect x="2" y="19" width="5.4" height="10" rx="0.6" fill="{0}"/>
+<rect x="9" y="9" width="5.4" height="20" rx="0.6" fill="{0}"/>
+<rect x="16" y="14" width="5.4" height="15" rx="0.6" fill="{0}"/>
+<rect x="23" y="3" width="5.4" height="26" rx="0.6" fill="{0}"/>
+'''
+
+"com.system76.CosmicTerm" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{8}"/>
+<rect x="1.8" y="8" width="28.4" height="19.2" rx="0.5" fill="{9}"/>
+<path d="M6 12L12 17L6 22M14 22H23" fill="none" stroke="{1}" stroke-width="2.25"/>
+'''
+
+"com.system76.CosmicTerm-2" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{9}"/>
+<rect x="1.8" y="8" width="28.4" height="19.2" rx="0.5" fill="{10}"/>
+<path d="M6 12L11 17L6 22M13 22H19" fill="none" stroke="{6}" stroke-width="2.25"/>
+'''
+
+"com.system76.CosmicTerm-3" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{8}"/>
+<rect x="1.8" y="5" width="28.4" height="22.2" rx="0.5" fill="{9}"/>
+<path d="M6 12L12 17L6 22M14 22H23" fill="none" stroke="{1}" stroke-width="2.25"/>
+'''
+
+"com.system76.CosmicTerm-4" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{1}"/>
+<rect x="1.8" y="5" width="28.4" height="22.2" rx="0.5" fill="{9}"/>
+<path d="M6 12L11 17L6 22M13 22H19" fill="none" stroke="{6}" stroke-width="2.25"/>
+'''
+
+"com.system76.CosmicTerm-5" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{10}"/>
+<rect x="1" y="4" width="30" height="5" rx="0" fill="{11}"/>
+<path d="M6 12L12 17L6 22" fill="none" stroke="{12}" stroke-width="2.8"/>
+<rect x="15" y="21" width="9" height="2.6" rx="0" fill="{13}"/>
+'''
+
+"com.system76.CosmicTerm-6" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{7}"/>
+<rect x="1" y="4" width="30" height="5" rx="0" fill="{1}"/>
+<path d="M6 12L12 17L6 22" fill="none" stroke="{2}" stroke-width="2.8"/>
+<rect x="15" y="21" width="9" height="2.6" rx="0" fill="{0}"/>
+<rect x="3" y="5.5" width="2" height="2" rx="0" fill="{2}"/>
+<rect x="7" y="5.5" width="2" height="2" rx="0" fill="{0}"/>
+'''
+
+"com.system76.CosmicTerm-7" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{9}"/>
+<rect x="1" y="4" width="30" height="5" rx="0" fill="{10}"/>
+<path d="M6 12L12 17L6 22M14 22H23" fill="none" stroke="{8}" stroke-width="2.7"/>
+'''
+
+"com.system76.CosmicSettings" = '''
+<g transform="rotate(0 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(45 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(90 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(135 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(180 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(225 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(270 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(315 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<circle cx="16" cy="16" r="11.6" fill="{11}"/>
+<circle cx="16" cy="16" r="6" fill="{12}"/>
+<circle cx="16" cy="16" r="3.5" fill="{11}"/>
+<circle cx="16" cy="16" r="4.5" fill="{13}"/>
+'''
+
+"com.system76.CosmicSettings-2" = '''
+<rect x="2" y="5" width="28" height="3" rx="0" fill="{1}"/>
+<rect x="7" y="2" width="6" height="9" rx="0" fill="{0}"/>
+<rect x="2" y="15" width="28" height="3" rx="0" fill="{1}"/>
+<rect x="19" y="12" width="6" height="9" rx="0" fill="{0}"/>
+<rect x="2" y="25" width="28" height="3" rx="0" fill="{1}"/>
+<rect x="10" y="22" width="6" height="9" rx="0" fill="{0}"/>
+'''
+
+"com.system76.CosmicSettings-3" = '''
+<g transform="rotate(0 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(45 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(90 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(135 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(180 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(225 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(270 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(315 16 16)">
+<path fill="{14}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<circle cx="16" cy="16" r="11.6" fill="{14}"/>
+<circle cx="16" cy="16" r="6" fill="{10}"/>
+<circle cx="16" cy="16" r="3.5" fill="{14}"/>
+<circle cx="16" cy="16" r="6.5" fill="{15}"/>
+<circle cx="16" cy="16" r="3.5" fill="{10}"/>
+'''
+
+"com.system76.CosmicSettings-4" = '''
+<rect x="2" y="5" width="28" height="3" rx="0" fill="{3}"/>
+<rect x="7" y="2" width="6" height="9" rx="0.6" fill="{0}"/>
+<rect x="2" y="15" width="28" height="3" rx="0" fill="{3}"/>
+<rect x="19" y="12" width="6" height="9" rx="0.6" fill="{2}"/>
+<rect x="2" y="25" width="28" height="3" rx="0" fill="{3}"/>
+<rect x="10" y="22" width="6" height="9" rx="0.6" fill="{1}"/>
+'''
+
+"com.system76.CosmicSettings-5" = '''
+<g transform="rotate(0 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(45 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(90 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(135 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(180 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(225 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(270 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<g transform="rotate(315 16 16)">
+<path fill="{11}" d="M12.9 1H19L20 7H12Z" />
+</g>
+<circle cx="16" cy="16" r="11.6" fill="{11}"/>
+<circle cx="16" cy="16" r="6" fill="{8}"/>
+<circle cx="16" cy="16" r="3.5" fill="{11}"/>
+'''
+
+"com.system76.CosmicSettings-6" = '''
+<rect x="2" y="5" width="28" height="3" rx="0" fill="{1}"/>
+<rect x="7" y="2" width="6" height="9" rx="1" fill="{1}"/>
+<rect x="9" y="4" width="2" height="5" rx="0" fill="{7}"/>
+<rect x="2" y="15" width="28" height="3" rx="0" fill="{1}"/>
+<rect x="19" y="12" width="6" height="9" rx="1" fill="{1}"/>
+<rect x="21" y="14" width="2" height="5" rx="0" fill="{7}"/>
+<rect x="2" y="25" width="28" height="3" rx="0" fill="{1}"/>
+<rect x="10" y="22" width="6" height="9" rx="1" fill="{1}"/>
+<rect x="12" y="24" width="2" height="5" rx="0" fill="{7}"/>
+'''
+
+"com.system76.CosmicEdit" = '''
+<path fill="{14}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{15}" d="M20 1V9H28Z" />
+<path d="M9 13H23M9 17H21M9 21H24M9 25H18" fill="none" stroke="{0}" stroke-width="1.6"/>
+'''
+
+"com.system76.CosmicEdit-2" = '''
+<path fill="{16}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{17}" d="M20 1V9H28Z" />
+<path d="M9 13H23M9 17H21M9 21H24M9 25H18" fill="none" stroke="{18}" stroke-width="1.8"/>
+<rect x="5" y="1" width="4" height="30" rx="0" fill="{15}"/>
+'''
+
+"com.system76.CosmicStore" = '''
+<path d="M10 12V8A6 6 0 0 1 22 8V12" fill="none" stroke="{11}" stroke-width="3"/>
+<path fill="{0}" d="M4 10H28L30 29H2Z" />
+<rect x="11" y="14" width="4.8" height="4.8" rx="0" fill="{14}"/>
+<rect x="11" y="20" width="4.8" height="4.8" rx="0" fill="{14}"/>
+<rect x="17" y="14" width="4.8" height="4.8" rx="0" fill="{14}"/>
+<rect x="17" y="20" width="4.8" height="4.8" rx="0" fill="{14}"/>
+'''
+
+"com.system76.CosmicStore-2" = '''
+<path d="M10 12V8A6 6 0 0 1 22 8V12" fill="none" stroke="{19}" stroke-width="3"/>
+<path fill="{2}" d="M4 10H28L30 29H2Z" />
+<g transform="translate(10 13) scale(0.38)">
+<rect x="2" y="2" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="2" y="12" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="2" y="22" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="12" y="2" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="12" y="12" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="12" y="22" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="22" y="2" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="22" y="12" width="8" height="8" rx="1" fill="{8}"/>
+<rect x="22" y="22" width="8" height="8" rx="1" fill="{8}"/>
+</g>
+'''
+
+"com.system76.CosmicStore-3" = '''
+<path d="M10 12V8A6 6 0 0 1 22 8V12" fill="none" stroke="{11}" stroke-width="3"/>
+<path fill="{0}" d="M4 10H28L30 29H2Z" />
+<g transform="translate(10 13) scale(0.38)">
+<rect x="2" y="2" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="2" y="12" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="2" y="22" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="12" y="2" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="12" y="12" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="12" y="22" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="22" y="2" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="22" y="12" width="8" height="8" rx="0" fill="{7}"/>
+<rect x="22" y="22" width="8" height="8" rx="0" fill="{7}"/>
+</g>
+'''
+
+"com.system76.CosmicStore-4" = '''
+<path d="M10 12V8A6 6 0 0 1 22 8V12" fill="none" stroke="{6}" stroke-width="3"/>
+<path fill="{3}" d="M4 10H28L30 29H2Z" />
+<g transform="translate(10 13) scale(0.38)">
+<rect x="2" y="2" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="2" y="12" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="2" y="22" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="12" y="2" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="12" y="12" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="12" y="22" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="22" y="2" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="22" y="12" width="8" height="8" rx="2" fill="{19}"/>
+<rect x="22" y="22" width="8" height="8" rx="2" fill="{19}"/>
+</g>
+'''
+
+"com.system76.CosmicStore-5" = '''
+<path d="M10 12V8A6 6 0 0 1 22 8V12" fill="none" stroke="{19}" stroke-width="3"/>
+<path fill="{1}" d="M4 10H28L30 29H2Z" />
+<g transform="translate(10 13) scale(0.38)">
+<rect x="2" y="2" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="2" y="12" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="2" y="22" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="12" y="2" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="12" y="12" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="12" y="22" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="22" y="2" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="22" y="12" width="8" height="8" rx="0.5" fill="{8}"/>
+<rect x="22" y="22" width="8" height="8" rx="0.5" fill="{8}"/>
+</g>
+'''
+
+"com.system76.CosmicPlayer" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{12}"/>
+<path fill="{14}" d="M12 9L24 16L12 23Z" />
+'''
+
+"com.system76.CosmicPlayer-2" = '''
+<rect x="1" y="4" width="30" height="24" rx="1" fill="{14}"/>
+<rect x="1" y="24" width="30" height="4" rx="0" fill="{20}"/>
+<path fill="{21}" d="M12 9L24 16L12 23Z" />
+'''
+
+"com.system76.CosmicScreenshot" = '''
+<path fill="{11}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{12}"/>
+<circle cx="16" cy="17" r="4" fill="{14}"/>
+'''
+
+"com.system76.CosmicScreenshot-2" = '''
+<path fill="{14}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{22}"/>
+<circle cx="16" cy="17" r="4" fill="{23}"/>
+<rect x="4" y="10" width="4" height="2" rx="0" fill="{15}"/>
+'''
+
+"com.system76.CosmicLauncher" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{7}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+<g transform="translate(8 11) scale(0.49)">
+<circle cx="13" cy="13" r="9" fill="{10}"/>
+<circle cx="13" cy="13" r="5.5" fill="{7}"/>
+<path d="M19 19L28 28" fill="none" stroke="{10}" stroke-width="4"/>
+</g>
+'''
+
+"com.system76.CosmicLauncher-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{8}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+<g transform="translate(8 11) scale(0.49)">
+<circle cx="13" cy="13" r="9" fill="{16}"/>
+<circle cx="13" cy="13" r="5.5" fill="{8}"/>
+<path d="M19 19L28 28" fill="none" stroke="{16}" stroke-width="4"/>
+</g>
+'''
+
+"com.system76.CosmicLauncher-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{10}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+<g transform="translate(8 11) scale(0.49)">
+<circle cx="13" cy="13" r="9" fill="{16}"/>
+<circle cx="13" cy="13" r="5.5" fill="{10}"/>
+<path d="M19 19L28 28" fill="none" stroke="{16}" stroke-width="4"/>
+</g>
+'''
+
+"com.system76.CosmicLauncher-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{13}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+</g>
+<g transform="translate(8 11) scale(0.49)">
+<circle cx="13" cy="13" r="9" fill="{16}"/>
+<circle cx="13" cy="13" r="5.5" fill="{13}"/>
+<path d="M19 19L28 28" fill="none" stroke="{16}" stroke-width="4"/>
+</g>
+'''
+
+"com.system76.CosmicLauncher-5" = '''
+<circle cx="13" cy="13" r="11" fill="{24}"/>
+<circle cx="13" cy="13" r="6" fill="{25}"/>
+<path d="M20 20L30 30" fill="none" stroke="{24}" stroke-width="5"/>
+'''
+
+"com.system76.CosmicWorkspaces" = '''
+<rect x="1" y="3" width="22" height="19" rx="0" fill="{25}"/>
+<rect x="9" y="10" width="22" height="19" rx="0" fill="{20}"/>
+<rect x="9" y="10" width="22" height="4" rx="0" fill="{26}"/>
+'''
+
+"com.system76.CosmicAppletMinimize" = '''
+<rect x="3" y="23" width="26" height="5" rx="0" fill="{27}"/>
+'''
+
+"com.system76.CosmicAppletStatusArea" = '''
+<circle cx="7" cy="16" r="3" fill="{20}"/>
+<circle cx="16" cy="16" r="3" fill="{24}"/>
+<circle cx="25" cy="16" r="3" fill="{28}"/>
+'''
+
+"org.gnome.Calculator" = '''
+<rect x="4" y="1" width="24" height="30" rx="2" fill="{20}"/>
+<rect x="7" y="4" width="18" height="6" rx="0" fill="{22}"/>
+<rect x="7" y="13" width="4" height="4" rx="0" fill="{29}"/>
+<rect x="7" y="19" width="4" height="4" rx="0" fill="{29}"/>
+<rect x="7" y="25" width="4" height="4" rx="0" fill="{29}"/>
+<rect x="14" y="13" width="4" height="4" rx="0" fill="{29}"/>
+<rect x="14" y="19" width="4" height="4" rx="0" fill="{29}"/>
+<rect x="14" y="25" width="4" height="4" rx="0" fill="{29}"/>
+<rect x="21" y="13" width="4" height="4" rx="0" fill="{30}"/>
+<rect x="21" y="19" width="4" height="4" rx="0" fill="{30}"/>
+<rect x="21" y="25" width="4" height="4" rx="0" fill="{30}"/>
+'''
+
+"org.gnome.DiskUtility" = '''
+<rect x="4" y="1" width="24" height="30" rx="2" fill="{27}"/>
+<circle cx="16" cy="13" r="10" fill="{30}"/>
+<circle cx="16" cy="13" r="4" fill="{29}"/>
+<rect x="8" y="26" width="16" height="2" rx="0" fill="{22}"/>
+'''
+
+"user-home" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{16}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"user-home-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"user-home-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"user-home-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"user-home-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"user-home-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{13}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"user-home-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{25}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"user-home-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M1 15L16 2L31 15H27V29H19V20H13V29H5V15Z" />
+</g>
+'''
+
+"folder-documents" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{16}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{17}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-documents-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{18}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-documents-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{18}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-documents-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{18}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-documents-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{31}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-documents-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{13}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{19}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-documents-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{25}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{31}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-documents-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{31}" d="M20 1V9H28Z" />
+</g>
+'''
+
+"folder-download" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{16}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-download-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-download-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-download-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-download-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-download-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{13}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-download-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{25}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-download-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M12 2H20V16H29L16 30L3 16H12Z" />
+</g>
+'''
+
+"folder-music" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{16}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{16}"/>
+<circle cx="22" cy="21" r="5" fill="{16}"/>
+</g>
+'''
+
+"folder-music-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{17}"/>
+<circle cx="22" cy="21" r="5" fill="{17}"/>
+</g>
+'''
+
+"folder-music-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{17}"/>
+<circle cx="22" cy="21" r="5" fill="{17}"/>
+</g>
+'''
+
+"folder-music-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{17}"/>
+<circle cx="22" cy="21" r="5" fill="{17}"/>
+</g>
+'''
+
+"folder-music-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{6}"/>
+<circle cx="22" cy="21" r="5" fill="{6}"/>
+</g>
+'''
+
+"folder-music-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{13}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{13}"/>
+<circle cx="22" cy="21" r="5" fill="{13}"/>
+</g>
+'''
+
+"folder-music-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{25}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{25}"/>
+<circle cx="22" cy="21" r="5" fill="{25}"/>
+</g>
+'''
+
+"folder-music-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{6}"/>
+<circle cx="22" cy="21" r="5" fill="{6}"/>
+</g>
+'''
+
+"folder-pictures" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{16}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{0}"/>
+<circle cx="16" cy="17" r="4" fill="{16}"/>
+</g>
+'''
+
+"folder-pictures-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{0}"/>
+<circle cx="16" cy="17" r="4" fill="{17}"/>
+</g>
+'''
+
+"folder-pictures-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{0}"/>
+<circle cx="16" cy="17" r="4" fill="{17}"/>
+</g>
+'''
+
+"folder-pictures-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{0}"/>
+<circle cx="16" cy="17" r="4" fill="{17}"/>
+</g>
+'''
+
+"folder-pictures-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{0}"/>
+<circle cx="16" cy="17" r="4" fill="{13}"/>
+<rect x="4" y="10" width="4" height="2" rx="0" fill="{1}"/>
+</g>
+'''
+
+"folder-pictures-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{13}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{3}"/>
+<circle cx="16" cy="17" r="4" fill="{31}"/>
+<rect x="4" y="10" width="4" height="2" rx="0" fill="{2}"/>
+</g>
+'''
+
+"folder-pictures-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{25}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{1}"/>
+<circle cx="16" cy="17" r="4" fill="{13}"/>
+<rect x="4" y="10" width="4" height="2" rx="0" fill="{0}"/>
+</g>
+'''
+
+"folder-pictures-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M2 8H9L11 5H21L23 8H30V27H2Z" />
+<circle cx="16" cy="17" r="7" fill="{2}"/>
+<circle cx="16" cy="17" r="4" fill="{12}"/>
+<rect x="4" y="10" width="4" height="2" rx="0" fill="{3}"/>
+</g>
+'''
+
+"folder-publicshare" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{16}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{16}"/>
+<circle cx="7" cy="16" r="5" fill="{16}"/>
+<circle cx="24" cy="26" r="5" fill="{16}"/>
+</g>
+'''
+
+"folder-publicshare-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{17}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{17}"/>
+<circle cx="7" cy="16" r="5" fill="{17}"/>
+<circle cx="24" cy="26" r="5" fill="{17}"/>
+</g>
+'''
+
+"folder-publicshare-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{17}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{17}"/>
+<circle cx="7" cy="16" r="5" fill="{17}"/>
+<circle cx="24" cy="26" r="5" fill="{17}"/>
+</g>
+'''
+
+"folder-publicshare-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{17}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{17}"/>
+<circle cx="7" cy="16" r="5" fill="{17}"/>
+<circle cx="24" cy="26" r="5" fill="{17}"/>
+</g>
+'''
+
+"folder-publicshare-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{6}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{6}"/>
+<circle cx="7" cy="16" r="5" fill="{6}"/>
+<circle cx="24" cy="26" r="5" fill="{6}"/>
+</g>
+'''
+
+"folder-publicshare-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{13}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{13}"/>
+<circle cx="7" cy="16" r="5" fill="{13}"/>
+<circle cx="24" cy="26" r="5" fill="{13}"/>
+</g>
+'''
+
+"folder-publicshare-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{25}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{25}"/>
+<circle cx="7" cy="16" r="5" fill="{25}"/>
+<circle cx="24" cy="26" r="5" fill="{25}"/>
+</g>
+'''
+
+"folder-publicshare-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path d="M24 6L7 16L24 26" fill="none" stroke="{6}" stroke-width="3"/>
+<circle cx="24" cy="6" r="5" fill="{6}"/>
+<circle cx="7" cy="16" r="5" fill="{6}"/>
+<circle cx="24" cy="26" r="5" fill="{6}"/>
+</g>
+'''
+
+"folder-templates" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{16}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-templates-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-templates-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-templates-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<path fill="{17}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-templates-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-templates-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{13}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-templates-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{25}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-templates-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<path fill="{6}" d="M3 2V29H30ZM8 14L18 24H8Z" fill-rule="evenodd"/>
+</g>
+'''
+
+"folder-videos" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{16}"/>
+<path fill="{0}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"folder-videos-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{17}"/>
+<path fill="{0}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"folder-videos-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{17}"/>
+<path fill="{0}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"folder-videos-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{17}"/>
+<path fill="{0}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"folder-videos-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{6}"/>
+<path fill="{0}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"folder-videos-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{13}"/>
+<path fill="{3}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"folder-videos-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{25}"/>
+<path fill="{1}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"folder-videos-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{6}"/>
+<path fill="{2}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"user-desktop" = '''
+<path fill="{1}" d="M2 5H12L14 7H29V26H2Z" />
+<path fill="{0}" d="M1 9H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{16}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{16}"/>
+<path fill="{16}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"user-desktop-2" = '''
+<path fill="{6}" d="M1 5H13L16 8H28V27H1Z" />
+<path fill="{0}" d="M1 10H16L19 8H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{17}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{17}"/>
+<path fill="{17}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"user-desktop-3" = '''
+<path fill="{1}" d="M2 5H11V7H30V26H2Z" />
+<path fill="{0}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{17}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{17}"/>
+<path fill="{17}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"user-desktop-4" = '''
+<path fill="{6}" d="M2 6H16L18 4H30V26H2Z" />
+<path fill="{0}" d="M1 9H12L15 11H31V28H1Z" />
+<g transform="translate(8.8 11.3) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{17}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{17}"/>
+<path fill="{17}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"user-desktop-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{12}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{12}"/>
+<path fill="{0}" d="M1 10H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{6}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{6}"/>
+<path fill="{6}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"user-desktop-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{12}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{13}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{13}"/>
+<path fill="{13}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"user-desktop-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{12}"/>
+<path fill="{1}" d="M1 11H31L30 28H2Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{25}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{25}"/>
+<path fill="{25}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"user-desktop-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{13}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{6}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{6}"/>
+<path fill="{6}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+</g>
+'''
+
+"folder-6" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{2}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<path fill="{6}" d="M1 10H31V14H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"folder-8" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{3}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<path fill="{7}" d="M1 10H31V14H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"folder-10" = '''
+<path fill="{6}" d="M1 6H12L15 9H30V27H1Z" />
+<rect x="3" y="8" width="25" height="14" rx="0" fill="{7}"/>
+<path fill="{2}" d="M1 10H13L16 12H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"folder-12" = '''
+<path fill="{3}" d="M1 4H13L17 8H30V27H1Z" />
+<rect x="3" y="9" width="25" height="15" rx="0" fill="{6}"/>
+<path fill="{3}" d="M1 11H16L19 9H31V28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"folder-open-5" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{1}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{1}"/>
+<path fill="{0}" d="M5 11H32L28 28H1Z" />
+<path fill="{7}" d="M5 11H32L30.8 16H3.8Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"folder-open-7" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{0}"/>
+<path fill="{1}" d="M5 11H32L28 28H1Z" />
+<path fill="{7}" d="M5 11H32L30.8 16H3.8Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"folder-open-9" = '''
+<path fill="{6}" d="M2 4H13L16 7H30V26H2Z" />
+<rect x="4" y="9" width="24" height="14" rx="0" fill="{7}"/>
+<path fill="{1}" d="M5 11H32L28 28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"folder-open-11" = '''
+<path fill="{6}" d="M2 5H12L15 8H30V27H2Z" />
+<rect x="4" y="7" width="23" height="13" rx="0" fill="{7}"/>
+<rect x="5" y="6" width="9" height="3" rx="0" fill="{7}"/>
+<path fill="{0}" d="M5 11H32L28 28H1Z" />
+<g transform="translate(8.8 11.2) scale(0.46)">
+</g>
+'''
+
+"user-trash" = '''
+<path fill="{27}" d="M5 8H27L25 30H7ZM3 4H29V7H3ZM11 1H21V4H11Z" />
+<path d="M12 12V25M20 12V25" fill="none" stroke="{30}" stroke-width="2"/>
+'''
+
+"text-x-generic" = '''
+<path fill="{29}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{32}" d="M20 1V9H28Z" />
+<path d="M9 13H23M9 17H23M9 21H19" fill="none" stroke="{33}" stroke-width="2"/>
+'''
+
+"image-x-generic" = '''
+<rect x="1" y="3" width="30" height="26" rx="0" fill="{34}"/>
+<path fill="{33}" d="M2 27L13 12L18 19L22 15L30 27Z" />
+<circle cx="23" cy="9" r="3" fill="{20}"/>
+'''
+
+"audio-x-generic" = '''
+<path fill="{34}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{35}" d="M20 1V9H28Z" />
+<g transform="translate(7 10) scale(0.6)">
+<path fill="{33}" d="M10 6L27 2V23H24V10L13 13V25H10Z" />
+<circle cx="8" cy="24" r="5" fill="{33}"/>
+<circle cx="22" cy="21" r="5" fill="{33}"/>
+</g>
+'''
+
+"video-x-generic" = '''
+<path fill="{34}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{35}" d="M20 1V9H28Z" />
+<g transform="translate(7 10) scale(0.6)">
+<rect x="2" y="4" width="28" height="24" rx="0" fill="{33}"/>
+<path fill="{20}" d="M12 10L23 16L12 22Z" />
+</g>
+'''
+
+"application-zip" = '''
+<path fill="{27}" d="M5 1H20L28 9V31H5Z" />
+<path fill="{36}" d="M20 1V9H28Z" />
+<rect x="13" y="1" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="16" y="4" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="13" y="7" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="16" y="10" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="13" y="13" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="16" y="16" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="13" y="19" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="13" y="22" width="6" height="5" rx="0" fill="{33}"/>
+'''
+
+"system-shutdown-symbolic" = '''
+<path fill="{37}" d="M11 4A13 13 0 1 0 21 4L20 9A8 8 0 1 1 12 9Z" />
+<rect x="14" y="1" width="4" height="15" rx="1" fill="{37}"/>
+'''
+
+"audio-volume-muted-symbolic" = '''
+<path fill="{37}" d="M1 12H7L15 5V27L7 20H1Z" />
+<path d="M20 11L30 21M30 11L20 21" fill="none" stroke="{37}" stroke-width="3"/>
+'''
+
+"audio-volume-low-symbolic" = '''
+<path fill="{37}" d="M1 12H7L15 5V27L7 20H1Z" />
+<path d="M18 12Q22 16 18 20" fill="none" stroke="{37}" stroke-width="2.7"/>
+'''
+
+"audio-volume-medium-symbolic" = '''
+<path fill="{37}" d="M1 12H7L15 5V27L7 20H1Z" />
+<path d="M18 12Q22 16 18 20" fill="none" stroke="{37}" stroke-width="2.7"/>
+<path d="M22 8Q30 16 22 24" fill="none" stroke="{37}" stroke-width="2.7"/>
+'''
+
+"audio-volume-high-symbolic" = '''
+<path fill="{37}" d="M1 12H7L15 5V27L7 20H1Z" />
+<path d="M18 12Q22 16 18 20" fill="none" stroke="{37}" stroke-width="2.7"/>
+<path d="M22 8Q30 16 22 24" fill="none" stroke="{37}" stroke-width="2.7"/>
+<path d="M26 4Q37 16 26 28" fill="none" stroke="{37}" stroke-width="2.7"/>
+'''
+
+"bluetooth-active-symbolic" = '''
+<path fill="{37}" d="M14 0L25 9L18 16L25 23L14 32V20L8 26L5 23L12 16L5 9L8 6L14 12ZM17 7V12L20 9ZM17 20V25L20 23Z" fill-rule="evenodd"/>
+'''
+
+"bluetooth-disabled-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path d="M3 3L29 29" fill="none" stroke="black" stroke-width="6"/>
+</mask>
+</defs>
+<g mask="url(#gap)">
+<path fill="{37}" d="M14 0L25 9L18 16L25 23L14 32V20L8 26L5 23L12 16L5 9L8 6L14 12ZM17 7V12L20 9ZM17 20V25L20 23Z" fill-rule="evenodd"/>
+</g>
+<path d="M3 3L29 29" fill="none" stroke="{37}" stroke-width="3"/>
+'''
+
+"network-wireless-signal-none-symbolic" = '''
+<path fill="{37}" d="M12 24Q16 21 20 24L16 29Z" opacity="0.29"/>
+<path fill="{37}" d="M8 18Q16 12 24 18L21 22Q16 18 11 22Z" opacity="0.29"/>
+<path fill="{37}" d="M4 12Q16 3 28 12L25 16Q16 9 7 16Z" opacity="0.29"/>
+<path fill="{37}" d="M0 6Q16 -5 32 6L29 10Q16 1 3 10Z" opacity="0.29"/>
+'''
+
+"network-wireless-signal-weak-symbolic" = '''
+<path fill="{37}" d="M12 24Q16 21 20 24L16 29Z" opacity="1"/>
+<path fill="{37}" d="M8 18Q16 12 24 18L21 22Q16 18 11 22Z" opacity="0.29"/>
+<path fill="{37}" d="M4 12Q16 3 28 12L25 16Q16 9 7 16Z" opacity="0.29"/>
+<path fill="{37}" d="M0 6Q16 -5 32 6L29 10Q16 1 3 10Z" opacity="0.29"/>
+'''
+
+"network-wireless-signal-ok-symbolic" = '''
+<path fill="{37}" d="M12 24Q16 21 20 24L16 29Z" opacity="1"/>
+<path fill="{37}" d="M8 18Q16 12 24 18L21 22Q16 18 11 22Z" opacity="1"/>
+<path fill="{37}" d="M4 12Q16 3 28 12L25 16Q16 9 7 16Z" opacity="0.29"/>
+<path fill="{37}" d="M0 6Q16 -5 32 6L29 10Q16 1 3 10Z" opacity="0.29"/>
+'''
+
+"network-wireless-signal-good-symbolic" = '''
+<path fill="{37}" d="M12 24Q16 21 20 24L16 29Z" opacity="1"/>
+<path fill="{37}" d="M8 18Q16 12 24 18L21 22Q16 18 11 22Z" opacity="1"/>
+<path fill="{37}" d="M4 12Q16 3 28 12L25 16Q16 9 7 16Z" opacity="1"/>
+<path fill="{37}" d="M0 6Q16 -5 32 6L29 10Q16 1 3 10Z" opacity="0.29"/>
+'''
+
+"network-wireless-signal-excellent-symbolic" = '''
+<path fill="{37}" d="M12 24Q16 21 20 24L16 29Z" opacity="1"/>
+<path fill="{37}" d="M8 18Q16 12 24 18L21 22Q16 18 11 22Z" opacity="1"/>
+<path fill="{37}" d="M4 12Q16 3 28 12L25 16Q16 9 7 16Z" opacity="1"/>
+<path fill="{37}" d="M0 6Q16 -5 32 6L29 10Q16 1 3 10Z" opacity="1"/>
+'''
+
+"network-wireless-disabled-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path d="M3 3L29 29" fill="none" stroke="black" stroke-width="6"/>
+</mask>
+</defs>
+<g mask="url(#gap)">
+<path fill="{37}" d="M12 24Q16 21 20 24L16 29Z" opacity="1"/>
+<path fill="{37}" d="M8 18Q16 12 24 18L21 22Q16 18 11 22Z" opacity="1"/>
+<path fill="{37}" d="M4 12Q16 3 28 12L25 16Q16 9 7 16Z" opacity="1"/>
+<path fill="{37}" d="M0 6Q16 -5 32 6L29 10Q16 1 3 10Z" opacity="1"/>
+</g>
+<path d="M3 3L29 29" fill="none" stroke="{37}" stroke-width="3"/>
+'''
+
+"notification-symbolic" = '''
+<path fill="{37}" d="M3 25L6 20V14Q6 6 13 5V2H19V5Q26 6 26 14V20L29 25ZM12 27H20A4 4 0 0 1 12 27" />
+'''
+
+"notification-disabled-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path d="M3 3L29 29" fill="none" stroke="black" stroke-width="6"/>
+</mask>
+</defs>
+<g mask="url(#gap)">
+<path fill="{37}" d="M3 25L6 20V14Q6 6 13 5V2H19V5Q26 6 26 14V20L29 25ZM12 27H20A4 4 0 0 1 12 27" />
+</g>
+<path d="M3 3L29 29" fill="none" stroke="{37}" stroke-width="3"/>
+'''
+
+"notification-new-symbolic" = '''
+<path fill="{37}" d="M3 25L6 20V14Q6 6 13 5V2H19V5Q26 6 26 14V20L29 25ZM12 27H20A4 4 0 0 1 12 27" />
+<circle cx="24" cy="8" r="7" fill="{22}"/>
+<circle cx="24" cy="8" r="5" fill="{24}"/>
+'''
+
+"cosmic-applet-battery-level-0-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="0.0" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-0-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="0.0" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-0-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="0.0" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+<path fill="{37}" d="M13 10H16V17H13ZM13 19H16V22H13Z" />
+'''
+
+"cosmic-applet-battery-level-0-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="0.0" height="16" rx="1" fill="{37}"/>
+<path fill="{37}" d="M13 10H16V17H13ZM13 19H16V22H13Z" />
+'''
+
+"cosmic-applet-battery-level-10-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="2.7" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-10-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="2.7" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-10-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="2.7" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+<path fill="{37}" d="M13 10H16V17H13ZM13 19H16V22H13Z" />
+'''
+
+"cosmic-applet-battery-level-10-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="2.7" height="16" rx="1" fill="{37}"/>
+<path fill="{37}" d="M13 10H16V17H13ZM13 19H16V22H13Z" />
+'''
+
+"cosmic-applet-battery-level-100-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="27.0" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-100-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="27.0" height="16" rx="1" fill="{37}"/>
+'''
+
+"cosmic-applet-battery-level-20-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="5.4" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-20-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="5.4" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-20-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="5.4" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+'''
+
+"cosmic-applet-battery-level-20-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="5.4" height="16" rx="1" fill="{37}"/>
+'''
+
+"cosmic-applet-battery-level-35-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="9.45" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-35-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="9.45" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-35-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="9.45" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+'''
+
+"cosmic-applet-battery-level-35-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="9.45" height="16" rx="1" fill="{37}"/>
+'''
+
+"cosmic-applet-battery-level-5-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="1.35" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-5-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="1.35" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-5-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="1.35" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+<path fill="{37}" d="M13 10H16V17H13ZM13 19H16V22H13Z" />
+'''
+
+"cosmic-applet-battery-level-5-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="1.35" height="16" rx="1" fill="{37}"/>
+<path fill="{37}" d="M13 10H16V17H13ZM13 19H16V22H13Z" />
+'''
+
+"cosmic-applet-battery-level-50-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="13.5" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-50-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="13.5" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-50-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="13.5" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+'''
+
+"cosmic-applet-battery-level-50-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="13.5" height="16" rx="1" fill="{37}"/>
+'''
+
+"cosmic-applet-battery-level-65-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="17.55" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-65-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="17.55" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-65-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="17.55" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+'''
+
+"cosmic-applet-battery-level-65-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="17.55" height="16" rx="1" fill="{37}"/>
+'''
+
+"cosmic-applet-battery-level-80-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="21.6" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-80-limited-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="21.6" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-80-limited-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="21.6" height="16" rx="1" fill="{37}"/>
+<rect x="23" y="7" width="2" height="18" rx="0" fill="{22}"/>
+'''
+
+"cosmic-applet-battery-level-80-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="21.6" height="16" rx="1" fill="{37}"/>
+'''
+
+"cosmic-applet-battery-level-90-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="24.3" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"cosmic-applet-battery-level-90-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="24.3" height="16" rx="1" fill="{37}"/>
+'''
+
+"battery-level-30-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="8.1" height="16" rx="1" fill="{37}"/>
+'''
+
+"battery-level-30-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="8.1" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"battery-level-40-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="10.8" height="16" rx="1" fill="{37}"/>
+'''
+
+"battery-level-40-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="10.8" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"battery-level-60-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="16.2" height="16" rx="1" fill="{37}"/>
+'''
+
+"battery-level-60-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="16.2" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"battery-level-70-symbolic" = '''
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="18.9" height="16" rx="1" fill="{37}"/>
+'''
+
+"battery-level-70-charging-symbolic" = '''
+<defs>
+<mask id="gap">
+<rect x="0" y="0" width="32" height="32" rx="0" fill="white"/>
+<path fill="black" d="M18 4L8 18H14L12 28L22 14H16Z" />
+</mask>
+</defs>
+<g mask="url(#gap)">
+<rect x="1" y="8" width="27" height="16" rx="2" opacity=".34" fill="{37}"/>
+<rect x="29" y="12" width="2" height="8" rx="1" fill="{37}"/>
+<rect x="1" y="8" width="18.9" height="16" rx="1" fill="{37}"/>
+<path d="M18 4L8 18H14L12 28L22 14H16Z" fill="none" stroke="{29}" stroke-width="1.2"/>
+</g>
+'''
+
+"com.system76.CosmicAppletTime-symbolic" = '''
+<circle cx="16" cy="16" r="14" fill="{27}"/>
+<path d="M16 6V16L23 20" fill="none" stroke="{22}" stroke-width="3"/>
+'''
+
+"com.system76.CosmicAppletInputSources-symbolic" = '''
+<rect x="1" y="6" width="30" height="20" rx="1" fill="{27}"/>
+<rect x="4" y="10" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="4" y="15" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="9" y="10" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="9" y="15" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="14" y="10" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="14" y="15" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="19" y="10" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="19" y="15" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="24" y="10" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="24" y="15" width="3" height="3" rx="0" fill="{22}"/>
+<rect x="8" y="21" width="16" height="2" rx="0" fill="{22}"/>
+'''
+
+"preferences-about" = '''
+<circle cx="16" cy="16" r="14" fill="{20}"/>
+<rect x="14" y="13" width="4" height="12" rx="0" fill="{22}"/>
+<circle cx="16" cy="8" r="2" fill="{22}"/>
+'''
+
+"preferences-appearance" = '''
+<g transform="translate(0 0) scale(1)">
+<rect x="2" y="2" width="8" height="8" rx="1" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="1" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="1" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="1" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="1" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="1" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="1" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="1" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="1" fill="{4}"/>
+</g>
+'''
+
+"preferences-appearance-2" = '''
+<g transform="translate(0 0) scale(1)">
+<rect x="2" y="2" width="8" height="8" rx="0" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="0" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="0" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="0" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="0" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="0" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="0" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="0" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="0" fill="{4}"/>
+</g>
+'''
+
+"preferences-appearance-3" = '''
+<g transform="translate(0 0) scale(1)">
+<rect x="2" y="2" width="8" height="8" rx="2" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="2" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="2" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="2" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="2" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="2" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="2" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="2" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="2" fill="{4}"/>
+</g>
+'''
+
+"preferences-appearance-4" = '''
+<g transform="translate(0 0) scale(1)">
+<rect x="2" y="2" width="8" height="8" rx="0.5" fill="{0}"/>
+<rect x="2" y="12" width="8" height="8" rx="0.5" fill="{1}"/>
+<rect x="2" y="22" width="8" height="8" rx="0.5" fill="{0}"/>
+<rect x="12" y="2" width="8" height="8" rx="0.5" fill="{2}"/>
+<rect x="12" y="12" width="8" height="8" rx="0.5" fill="{3}"/>
+<rect x="12" y="22" width="8" height="8" rx="0.5" fill="{2}"/>
+<rect x="22" y="2" width="8" height="8" rx="0.5" fill="{4}"/>
+<rect x="22" y="12" width="8" height="8" rx="0.5" fill="{5}"/>
+<rect x="22" y="22" width="8" height="8" rx="0.5" fill="{4}"/>
+</g>
+'''
+
+"preferences-desktop" = '''
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{30}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{20}"/>
+<path fill="{30}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+'''
+
+"preferences-desktop-accessibility" = '''
+<circle cx="16" cy="9" r="7" fill="{27}"/>
+<path fill="{27}" d="M2 30Q2 18 16 18Q30 18 30 30Z" />
+'''
+
+"preferences-dock" = '''
+<rect x="1" y="3" width="30" height="21" rx="1" fill="{30}"/>
+<rect x="3" y="5" width="26" height="17" rx="0" fill="{20}"/>
+<path fill="{30}" d="M13 24H19L20 27H24V29H8V27H12Z" />
+<rect x="6" y="17" width="20" height="4" rx="0" fill="{22}"/>
+'''
+
+"preferences-mouse" = '''
+<rect x="7" y="1" width="18" height="30" rx="9" fill="{20}"/>
+<rect x="15" y="5" width="2" height="7" rx="0" fill="{22}"/>
+'''
+
+"preferences-touchpad" = '''
+<rect x="1" y="5" width="30" height="22" rx="2" fill="{20}"/>
+<rect x="2" y="21" width="28" height="1" rx="0" fill="{30}"/>
+'''
+
+"preferences-vpn" = '''
+<path fill="{24}" d="M16 1L29 6Q29 25 16 31Q3 25 3 6Z" />
+'''
+
+"preferences-region-and-language" = '''
+<circle cx="16" cy="16" r="14" fill="{20}"/>
+<path d="M2 16H30M16 2Q1 16 16 30Q31 16 16 2" fill="none" stroke="{30}" stroke-width="2"/>
+'''
+
+"preferences-wired" = '''
+<rect x="3" y="4" width="26" height="23" rx="0" fill="{20}"/>
+<rect x="7" y="8" width="18" height="12" rx="0" fill="{22}"/>
+<rect x="12" y="18" width="8" height="5" rx="0" fill="{22}"/>
+'''

@@ -1,0 +1,122 @@
+{
+  "Paper": {
+    "family": "Classic",
+    "colors": "#679fe2 #ffffff #ffffff #679fe2 #679fe2 #ffffff #c6cdd5 #ff991c #697481 #111318 #985107 #c6cdd5 #697481 #ffffff #ffffff #c2c2c4 #275080 #224166 - - #679fe2 - #13161b - #ffffff #c6cdd5 #ffffff #c6cdd5 #ff991c #ffffff #275080 - #c2c2c4 #275080 #ffffff #c2c2c4 #979da5 #f7f9fc"
+  },
+  "Blueprint": {
+    "family": "Classic",
+    "colors": "#207ada #99abbe #99abbe #207ada #207ada #99abbe #f8fbff #13161b #ffad23 #207ada #090b0d #99abbe #697481 #207ada #f8fbff #bcbfc4 #985107 #0c427d #0e3764 - #207ada - #13161b - #f8fbff #99abbe #f8fbff #99abbe #ffad23 #f8fbff #0c427d - #bcbfc4 #0c427d #f8fbff #bcbfc4 #768494 #f7f9fc"
+  },
+  "Graphite": {
+    "family": "Classic",
+    "colors": "#454951 #ced1d6 #ced1d6 #454951 #454951 #ced1d6 #60646c #60646c #84878e #0b0c0e #51555c #60646c #222429 #ced1d6 #ced1d6 #96999f #eeeeee #b7bbc1 #26282d - #454951 - #101114 - #ced1d6 #60646c #ced1d6 #60646c #95999f #ced1d6 #b7bbc1 - #96999f #31343a #ced1d6 #96999f #36393e #bec2c8"
+  },
+  "Harbor": {
+    "family": "Classic",
+    "colors": "#268aa9 #c3d0d5 #c3d0d5 #268aa9 #268aa9 #c3d0d5 #f6fbfd #f6fbfd #268aa9 #697481 #10151b #c3d0d5 #697481 #ffa126 #f6fbfd #bbbfc2 #985107 #0e486a #0f3b55 - #268aa9 - #13161b - #f6fbfd #c3d0d5 #f6fbfd #c3d0d5 #ffa126 #f6fbfd #0e486a - #bbbfc2 #0e486a #f6fbfd #bbbfc2 #95a0a5 #f7f9fc"
+  },
+  "Desk": {
+    "family": "Classic",
+    "colors": "#458bea #ffffff #ffffff #458bea #458bea #ffffff #e2e5e9 #ff871b #ffffff #17181a #985107 #e2e5e9 #697481 #458bea #ffffff #c2c2c4 #1a4983 #183c68 - - #458bea - #13161b - #ffffff #e2e5e9 #ffffff #e2e5e9 #ff871b #ffffff #1a4983 - #c2c2c4 #1a4983 #ffffff #c2c2c4 #acafb3 #f7f9fc"
+  },
+  "Porcelain": {
+    "family": "Classic",
+    "colors": "#92b8da #eaedf0 #eaedf0 #92b8da #92b8da #eaedf0 #ffffff #13161b #ef961f #697481 #111318 #eaedf0 #697481 #ffffff #ffffff #c2c2c4 #985107 #375a7d #2e4864 - #92b8da - #13161b - #ffffff #eaedf0 #ffffff #eaedf0 #ef961f #ffffff #375a7d - #c2c2c4 #375a7d #ffffff #c2c2c4 #b2b5b9 #f7f9fc"
+  },
+  "Ink": {
+    "family": "Classic",
+    "colors": "#235ea9 #f5f8fb #f5f8fb #235ea9 #235ea9 #f5f8fb #235ea9 #afb9c6 #235ea9 #090b0d #ffab10 #afb9c6 #697481 #235ea9 #f5f8fb #babdc1 #985107 #0d386a #0f2f55 - #235ea9 - #13161b - #f5f8fb #afb9c6 #f5f8fb #afb9c6 #ffab10 #f5f8fb #0d386a - #babdc1 #0d386a #f5f8fb #babdc1 #868f9a #f7f9fc"
+  },
+  "Steel": {
+    "family": "Classic",
+    "colors": "#748ea6 #929eae #929eae #748ea6 #748ea6 #929eae #e4eaf0 #13161b #e4eaf0 #1b1c20 - #929eae #697481 #fa9221 #e4eaf0 #aeb3b9 #985107 #2c4a69 #263c55 - #748ea6 - #13161b - #e4eaf0 #929eae #e4eaf0 #929eae #fa9221 #e4eaf0 #2c4a69 - #aeb3b9 #2c4a69 #e4eaf0 #aeb3b9 #717b88 #f7f9fc"
+  },
+  "Pacific": {
+    "family": "Classic",
+    "colors": "#008bc9 #f9fcff #f9fcff #008bc9 #008bc9 #f9fcff #c6d5e2 #ff9c19 #697481 #10151b #985107 #c6d5e2 #697481 #008bc9 #f9fcff #bdc0c4 #004977 #053c5f - - #008bc9 - #13161b - #f9fcff #c6d5e2 #f9fcff #c6d5e2 #ff9c19 #f9fcff #004977 - #bdc0c4 #004977 #f9fcff #bdc0c4 #97a3ae #f7f9fc"
+  },
+  "Ledger": {
+    "family": "Classic",
+    "colors": "#5383c9 #bac0cb #bac0cb #5383c9 #5383c9 #bac0cb #fffefa #bac0cb #ffb329 #fffefa #17181a #bac0cb #697481 #fffefa #fffefa #c2c2c0 #985107 #204677 #1d3a5f - #5383c9 - #13161b - #fffefa #bac0cb #fffefa #bac0cb #ffb329 #fffefa #204677 - #c2c2c0 #204677 #fffefa #c2c2c0 #8f949d #f7f9fc"
+  },
+  "Glacier": {
+    "family": "Vivid",
+    "colors": "#007aff #00ceff #00edac #1660ea #00ceff #007aff #034da2 #0095ff #062752 - #062752 #007aff #00ceff #00edac #1660ea #00ceff #007aff #0264d2 #f4f9ff #87c0ff #007aff #00ceff #062752 #00edac #00edac #034da2 #00ceff #1660ea #00ceff #f4f9ff #034da2 #04438d #b6c2d2 #034da2 #87c0ff #6598d2 #1251c2 #f4f8fc"
+  },
+  "Spectrum": {
+    "family": "Vivid",
+    "colors": "#00db69 #ff5a00 #ffc400 #0084ff #ff5a00 #00db69 #5298ad #062952 - - - #87c5ff #ffc400 #0353a2 #ff5a00 #ffc400 #0084ff #026cd2 #f4f9ff #04488d #0084ff #ffc400 #062952 #00db69 #00db69 #0353a2 #ffc400 #ff5a00 #ffc400 #f4f9ff #0353a2 #00db69 #b6c3d2 #0353a2 #87c5ff #659cd2 #be4d15 #f4f8fc"
+  },
+  "Lagoon": {
+    "family": "Vivid",
+    "colors": "#00eaff #00bebe #0072ff #22ef93 #00bebe #00eaff #87e0e0 #00ccd3 #0356a9 - #063644 #00bebe #00eaff #22ef93 #0072ff #00eaff #00bebe #029b9e #f4f9ff #063644 #00bebe #00eaff #063644 #22ef93 #22ef93 #03757c #00eaff #0072ff #00eaff #f4f9ff #03757c #04656d #b6c6ce #03757c #87e0e0 #65b4b7 #0262ce #f4f8fc"
+  },
+  "Volt": {
+    "family": "Vivid",
+    "colors": "#0da955 #b0fb00 #006afa #00dbff #b0fb00 #0da955 #03449f #008efc #062351 #f4f9ff #062351 #00dbff #b0fb00 #00dbff #0da955 #00dbff #006afa #0258ce #f4f9ff #87b9fd #006afa #00dbff #062351 #b0fb00 #b0fb00 #03449f #00dbff #0da955 #00dbff #f4f9ff #03449f #043b8b #b6c1d2 #03449f #87b9fd #6592d0 #0b8654 #f4f8fc"
+  },
+  "Aurora": {
+    "family": "Vivid",
+    "colors": "#00a1ff #ffdb00 #00fa76 #00d7da #ffdb00 #00a1ff #0363a2 #52b4ad #062f52 - #062f52 #00a1ff #ffdb00 #00fa76 #00d7da #ffdb00 #00a1ff #0283d2 #f4f9ff #87d3ff #00a1ff #ffdb00 #062f52 #00fa76 #00fa76 #0363a2 #ffdb00 #00d7da #ffdb00 #f4f9ff #0363a2 #04558d #b6c4d2 #0363a2 #87d3ff #65a8d2 #02abb7 #f4f8fc"
+  },
+  "Marine": {
+    "family": "Vivid",
+    "colors": "#00baff #0095ff #00ffcb #005bff #0095ff #00baff #008fee #062052 - - - #87b2ff #00ffcb #033ba2 #0095ff #00ffcb #005bff #024cd2 #f4f9ff #04348d #005bff #00ffcb #062052 #00baff #00baff #033ba2 #00ffcb #0095ff #00ffcb #f4f9ff #033ba2 #00baff #b6c1d2 #033ba2 #87b2ff #658cd2 #0277d2 #f4f8fc"
+  },
+  "Ember": {
+    "family": "Vivid",
+    "colors": "#ffdf00 #ff8a00 #007bff #00daff #ff8a00 #ffdf00 #ffc887 #ffa500 #1d5696 - #3e2a1a #ff8a00 #ffdf00 #00daff #007bff #ffdf00 #ff8a00 #cd7107 #f4f9ff #3e2a1a #ff8a00 #ffdf00 #3e2a1a #00daff #00daff #97560e #ffdf00 #007bff #ffdf00 #f4f9ff #97560e #804b11 #c5c3c3 #97560e #ffc887 #cd9f6b #1066c3 #f4f8fc"
+  },
+  "Pool": {
+    "family": "Vivid",
+    "colors": "#0086ed #00e3ff #00c888 #c6fc00 #00e3ff #0086ed #037a5d #3fd95c #063838 #f4f9ff #063838 #c6fc00 #00e3ff #c6fc00 #0086ed #c6fc00 #00c888 #02a373 #f4f9ff #87e5c7 #00c888 #c6fc00 #063838 #00e3ff #00e3ff #037a5d #c6fc00 #0086ed #c6fc00 #f4f9ff #037a5d #046953 #b6c7cb #037a5d #87e5c7 #65b8a2 #0272be #f4f8fc"
+  },
+  "Dusk": {
+    "family": "Vivid",
+    "colors": "#0071ec #ff6900 #ffc000 #00c4ff #ff6900 #0071ec #034897 #526ea0 #06254e - #06254e #0071ec #ff6900 #ffc000 #00c4ff #ff6900 #0071ec #025dc3 #f4f9ff #87bcf6 #0071ec #ff6900 #06254e #ffc000 #ffc000 #034897 #ff6900 #00c4ff #ff6900 #f4f9ff #034897 #043f84 #b6c2d1 #034897 #87bcf6 #6595ca #029bd1 #f4f8fc"
+  },
+  "Polar": {
+    "family": "Vivid",
+    "colors": "#00f5c9 #00ce82 #0081ff #00bfff #00ce82 #00f5c9 #00abff #063652 - - - #87e1ff #0081ff #0375a2 #00ce82 #0081ff #00bfff #029bd2 #f4f9ff #04658d #00bfff #0081ff #063652 #00f5c9 #00f5c9 #0375a2 #0081ff #00ce82 #0081ff #f4f9ff #0375a2 #00f5c9 #b6c6d2 #0375a2 #87e1ff #65b5d2 #02a676 #f4f8fc"
+  },
+  "Cloud": {
+    "family": "Tonal",
+    "colors": "#c5d0dc #e9eff6 #d3dce5 #ffffff #e9eff6 #c5d0dc #f5f7fb #f4f9ff #394050 #e9eff6 #c5d0dc #d3dce5 #f4f9ff #8a909c #d3dce5 #c5d0dc #f5f7fb #c4c7cf #8a909c #394050 #e9eff6 #394050 #394050 #f5f7fb #ffffff #8a909c #f5f7fb #d3dce5 #c5d0dc #f4f9ff #8a909c #757b88 #c3c9d2 #8a909c #f5f7fb #c4c7cf #abb3be #ffffff"
+  },
+  "Slate": {
+    "family": "Tonal",
+    "colors": "#9299a2 #a5acb6 #828b97 #737d89 #a5acb6 #9299a2 #4f5765 #f4f9ff #232a3b #828b97 #737d89 #9299a2 #4f5765 #f4f9ff #9299a2 #737d89 #c4c8ce #9a9fa8 #4f5765 #c4c8ce #828b97 #232a3b #232a3b #c4c8ce #a5acb6 #4f5765 #c4c8ce #9299a2 #737d89 #f4f9ff #4f5765 #444b5a #bec3cc #4f5765 #c4c8ce #9a9fa8 #757c87 #a5acb6"
+  },
+  "Ice": {
+    "family": "Tonal",
+    "colors": "#00bcee #008abf #38d6ff #00a3d9 #008abf #00bcee #037398 #f4f9ff #06354e #00bcee #008abf #00a3d9 #f4f9ff #037398 #00a3d9 #008abf #87e0f7 #65b4cb #037398 #87e0f7 #00bcee #06354e #06354e #87e0f7 #38d6ff #037398 #87e0f7 #00a3d9 #008abf #f4f9ff #037398 #046385 #b6c6d1 #037398 #87e0f7 #65b4cb #0286b5 #38d6ff"
+  },
+  "Cobalt": {
+    "family": "Tonal",
+    "colors": "#4895ff #2684ff #0057cb #1875ff #2684ff #4895ff #f4f9ff #0c2552 #0c2552 #1875ff #0057cb #92beff #f4f9ff #124aa2 #2684ff #0057cb #92beff #6f96d2 #124aa2 #10408d #1875ff #0c2552 #0c2552 #92beff #4895ff #124aa2 #92beff #2684ff #0057cb #f4f9ff #124aa2 #124aa2 #b8c2d2 #124aa2 #92beff #6f96d2 #1f6bd2 #4895ff"
+  },
+  "Sage": {
+    "family": "Tonal",
+    "colors": "#108f55 #19ae6c #1fba71 #2ec97e #19ae6c #108f55 #93d9ba #f4f9ff #0c3232 #19ae6c #108f55 #1fba71 #f4f9ff #126b4d #1fba71 #108f55 #93d9ba #70ae97 #126b4d #0c3232 #19ae6c #0c3232 #0c3232 #93d9ba #2ec97e #126b4d #93d9ba #1fba71 #108f55 #f4f9ff #126b4d #105c46 #b8c5ca #126b4d #93d9ba #70ae97 #1a9761 #2ec97e"
+  },
+  "Silver": {
+    "family": "Tonal",
+    "colors": "#b9bec4 #cfd3d7 #c0c4c8 #a6abb0 #cfd3d7 #b9bec4 #727882 #f4f9ff #303746 #c0c4c8 #a6abb0 #b9bec4 #727882 #f4f9ff #b9bec4 #a6abb0 #e1e3e5 #b3b6bc #727882 #e1e3e5 #c0c4c8 #303746 #303746 #e1e3e5 #cfd3d7 #727882 #e1e3e5 #b9bec4 #a6abb0 #f4f9ff #727882 #616772 #c1c7cf #727882 #e1e3e5 #b3b6bc #959ba3 #cfd3d7"
+  },
+  "Denim": {
+    "family": "Tonal",
+    "colors": "#397bb4 #216499 #5491c7 #397db8 #216499 #397bb4 #244e76 #f4f9ff #132741 #397bb4 #216499 #397db8 #f4f9ff #244e76 #397db8 #216499 #a2c1dc #7d99b4 #244e76 #a2c1dc #397bb4 #132741 #132741 #a2c1dc #5491c7 #244e76 #a2c1dc #397db8 #216499 #f4f9ff #244e76 #204468 #bac2ce #244e76 #a2c1dc #7d99b4 #2f6799 #5491c7"
+  },
+  "Pine": {
+    "family": "Tonal",
+    "colors": "#10be98 #03ad8e #007e68 #009e80 #03ad8e #10be98 #f4f9ff #062e36 #062e36 #009e80 #007e68 #87d1c3 #f4f9ff #036258 #03ad8e #007e68 #87d1c3 #65a79e #036258 #04544f #009e80 #062e36 #062e36 #87d1c3 #10be98 #036258 #87d1c3 #03ad8e #007e68 #f4f9ff #036258 #036258 #b6c4cb #036258 #87d1c3 #65a79e #048c77 #10be98"
+  },
+  "Mist": {
+    "family": "Tonal",
+    "colors": "#647d86 #839aa2 #8199a3 #9aaeb5 #839aa2 #647d86 #c5d0d3 #f4f9ff #232e3d #839aa2 #647d86 #8199a3 #f4f9ff #4f606b #8199a3 #647d86 #c5d0d3 #9ba6ac #4f606b #232e3d #839aa2 #232e3d #232e3d #c5d0d3 #9aaeb5 #4f606b #c5d0d3 #8199a3 #647d86 #f4f9ff #4f606b #44535f #bec4cd #4f606b #c5d0d3 #9ba6ac #697d88 #9aaeb5"
+  },
+  "Frost": {
+    "family": "Tonal",
+    "colors": "#0092ee #21b1ff #0098ff #007be0 #21b1ff #0092ee #035ea2 #f4f9ff #062d52 #0098ff #007be0 #0092ee #035ea2 #f4f9ff #0092ee #007be0 #87cfff #65a5d2 #035ea2 #87cfff #0098ff #062d52 #062d52 #87cfff #21b1ff #035ea2 #87cfff #0092ee #007be0 #f4f9ff #035ea2 #04518d #b6c4d2 #035ea2 #87cfff #65a5d2 #0278c5 #21b1ff"
+  }
+}
