@@ -61,11 +61,31 @@ function previewSwatches(colors) {
 function globalPanel() {
   const mode = draft.globalPalette?.mode || "Original",
     colors = currentPalette();
-  $("source").textContent = desktop.detected
-    ? "From COSMIC · " + desktop.mode
-    : "Built-in fallback · " + desktop.mode;
+  const fine = $("fine");
+  fine.hidden = mode !== "Arc";
+  const matches = Object.keys(catalog.icons).filter(
+    (k) => "Fine line" in catalog.icons[k].choices,
+  );
+  fine.disabled = matches.every((k) => draft.picks[k] === "Fine line");
+  fine.textContent = fine.disabled
+    ? "Fine lines applied"
+    : "Apply fine lines (" + matches.length + ")";
+  fine.onclick = () =>
+    change(() => {
+      for (const k of matches) draft.picks[k] = "Fine line";
+    });
+  $("source").textContent =
+    mode === "GitHub Dark"
+      ? "Zed · fixed colors"
+      : mode === "Arc"
+        ? "Arc · sampled colors"
+        : desktop.detected
+          ? "From COSMIC · " + desktop.mode
+          : "Built-in fallback · " + desktop.mode;
   $("schemes").replaceChildren();
   const descriptions = {
+    "GitHub Dark": "Eleven colors from Zed’s GitHub Dark theme",
+    Arc: "Fixed colors sampled from the Arc icon sheet",
     COSMIC: "Desktop accent and system colors",
     Vivid: "Bright hues from your accent",
     Tonal: "Cool variations of your accent",
@@ -136,6 +156,12 @@ async function refreshPalette() {
   }
 }
 
+function swatchFor(role, colors) {
+  return (
+    desktop.roleMaps?.[draft.globalPalette.mode]?.[role] ??
+    (role in colors ? role : desktop.details[role])
+  );
+}
 function painted(iconKey, theme) {
   const spec = draft.colors?.[iconKey] || {},
     source = tones(iconKey, theme);
@@ -145,7 +171,9 @@ function painted(iconKey, theme) {
       ? source
       : tones(iconKey, spec.theme)
     : global
-      ? catalog.icons[iconKey].roles[theme].map((role) => global[role])
+      ? catalog.icons[iconKey].roles[theme].map(
+          (role) => global[swatchFor(role, global)],
+        )
       : source;
   return source.map((c, i) => spec.slots?.[i] || palette[i] || c);
 }
@@ -154,11 +182,60 @@ function paintXml(iconKey, theme) {
     to = painted(iconKey, theme);
   return original(iconKey, theme).replace(hex, (c) => to[from.indexOf(c)]);
 }
+// One stable group preference per draft. Toggling never overwrites prior edits.
+function editTargets() {
+  const peers = catalog.icons[key].matches;
+  return peers.length && !draft.separate?.includes(peers[0]) ? peers : [key];
+}
+function matchingPanel() {
+  const peers = catalog.icons[key].matches;
+  $("matches").hidden = !peers.length;
+  if (!peers.length) return;
+  const together = $("together");
+  together.checked = editTargets().length > 1;
+  together.onchange = () =>
+    change(() => {
+      const separate = new Set(draft.separate);
+      if (together.checked) separate.delete(peers[0]);
+      else separate.add(peers[0]);
+      draft.separate = [...separate];
+    });
+  const names = peers.map((k) => {
+    const { label, category } = catalog.icons[k];
+    return peers.some(
+      (other) => other !== k && catalog.icons[other].label === label,
+    )
+      ? label + " (" + category + ")"
+      : label;
+  });
+  $("peers").textContent = together.checked
+    ? names.join(" · ")
+    : "Editing this icon only";
+  const sync = $("syncMatch");
+  sync.hidden =
+    !together.checked ||
+    peers.every(
+      (k) =>
+        draft.picks[k] === draft.picks[key] &&
+        JSON.stringify(draft.colors?.[k]) ===
+          JSON.stringify(draft.colors?.[key]),
+    );
+  sync.onclick = () =>
+    change(() => {
+      for (const k of peers) {
+        draft.picks[k] = draft.picks[key];
+        if (draft.colors?.[key]) draft.colors[k] = clone(draft.colors[key]);
+        else if (draft.colors) delete draft.colors[k];
+      }
+    });
+}
 function setPalette(name) {
   change(() => {
     draft.colors ??= {};
-    if (name) draft.colors[key] = { theme: name };
-    else delete draft.colors[key];
+    for (const k of editTargets()) {
+      if (name) draft.colors[k] = { theme: name };
+      else delete draft.colors[k];
+    }
   });
 }
 // Keep the native color picker open during live preview. Commit one undo step on change.
@@ -179,7 +256,7 @@ function paintPanel() {
   }
   menu.value = spec.theme || "";
   menu.onchange = () => setPalette(menu.value);
-  $("reset").disabled = !draft.colors?.[key];
+  $("reset").disabled = !editTargets().some((k) => draft.colors?.[k]);
   $("reset").onclick = () => setPalette("");
   $("large").replaceChildren(icon(key));
   $("colors").replaceChildren();
@@ -198,13 +275,16 @@ function paintPanel() {
     function preview(val) {
       before ??= clone(draft);
       draft.colors ??= {};
-      const spec = (draft.colors[key] ??= {});
-      spec.slots ??= {};
-      spec.slots[i] = val;
+      const targets = editTargets();
+      for (const k of targets) {
+        const spec = (draft.colors[k] ??= {});
+        spec.slots ??= {};
+        spec.slots[i] = val;
+      }
       $("large").replaceChildren(icon(key));
       for (const node of document.querySelectorAll(".art[data-current]")) {
-        if (node.dataset.current === key)
-          node.replaceWith(icon(key, node.dataset.source));
+        if (targets.includes(node.dataset.current))
+          node.replaceWith(icon(node.dataset.current, node.dataset.source));
       }
     }
     function commit() {
@@ -239,7 +319,8 @@ function paintPanel() {
       if (e.key === "Enter") field.blur();
     };
     if (!spec.theme && currentPalette()) {
-      const role = catalog.icons[key].roles[theme][i];
+      const detail = catalog.icons[key].roles[theme][i];
+      const role = swatchFor(detail, currentPalette());
       pair.title = spec.slots?.[i] ? "Custom " + role : role + " · inherited";
       if (spec.slots?.[i]) pair.classList.add("manual");
     }
@@ -327,20 +408,19 @@ function change(action) {
   autosave();
 }
 function apply(scope, theme = draft.picks[key]) {
-  const targets = Object.keys(catalog.icons).filter(
-    (iconKey) =>
-      scope === "all" ||
-      (scope === "group"
-        ? catalog.icons[iconKey].category === catalog.icons[key].category
-        : iconKey === key),
-  );
   if (scope === "single") {
-    if (draft.picks[key] !== theme)
+    const peers = editTargets();
+    if (peers.some((k) => draft.picks[k] !== theme))
       change(() => {
-        draft.picks[key] = theme;
+        for (const k of peers) draft.picks[k] = theme;
       });
     return;
   }
+  const targets = Object.keys(catalog.icons).filter(
+    (k) =>
+      scope === "all" ||
+      catalog.icons[k].category === catalog.icons[key].category,
+  );
   const spec = clone(draft.colors?.[key]);
   change(() => {
     draft.colors ??= {};
@@ -422,6 +502,7 @@ function draw() {
     $("dock").append(control);
   }
   globalPanel();
+  matchingPanel();
   paintPanel();
   sidebar();
   drawChoices(item, chosen);
@@ -469,7 +550,7 @@ function drawChoices(item, chosen) {
   $("count").textContent =
     item.keys.length === 1
       ? "Icon filename"
-      : item.keys.length + " linked icons · updated together";
+      : item.keys.length + " filenames · always updated together";
   $("linked").textContent = item.keys.join("  ·  ");
 }
 async function start() {

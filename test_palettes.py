@@ -30,8 +30,8 @@ class GlobalPaletteTests(unittest.TestCase):
             self.assertEqual(result["mode"], variant)
             self.assertEqual(result["choices"]["COSMIC"]["Accent"], color)
             self.assertEqual(result["choices"]["COSMIC"]["Panel"], "#132a31")
-            for values in result["choices"].values():
-                self.assertEqual(len(values), 8)
+            for name, values in result["choices"].items():
+                self.assertEqual(len(values), {"Arc": 16, "GitHub Dark": 11}.get(name, 8))
 
     def test_overrides_and_linked_states(self):
         draft = self.lib.default()
@@ -61,3 +61,44 @@ class GlobalPaletteTests(unittest.TestCase):
                 self.assertEqual(
                     len(roles), len(self.lib.color_map(self.lib.default(theme), group, active))
                 )
+
+    def test_arc_fine_lines(self):
+        draft = self.lib.default()
+        for key, designs in self.lib.extras.items():
+            if "Fine line" in designs:
+                draft["picks"][key] = "Fine line"
+        for mode in palettes.MODES:
+            draft["globalPalette"] = {"mode": mode}
+            files = self.lib.files(draft)[1]
+            if mode == "Arc":
+                folder = files[self.lib.paths["folder-download"]]
+                for color in (b"#6ba4e7", b"#5b8cc5", b"#4b73a2"):
+                    self.assertIn(color, folder)
+                self.assertIn(b"#ff991c", files[self.lib.paths["folder-search"]])
+        draft["globalPalette"] = {"mode": "Arc", "overrides": {"Badge": "#2468ab"}}
+        self.assertIn(b"#2468ab", self.lib.files(draft)[1][self.lib.paths["folder-download"]])
+
+    def test_github_dark(self):
+        draft = self.lib.default()
+        spec = draft["globalPalette"] = {"mode": "GitHub Dark"}
+        draft["picks"]["folder-download"] = "Fine line"
+        files = self.lib.files(draft)[1]
+        expected = {
+            "010409",
+            "0d1117",
+            "151b23",
+            "212830",
+            "3d444d",
+            "656c76",
+            "9198a1",
+            "f0f6fc",
+            "ffffff",
+            "4493f8",
+            "1f6feb",
+        }
+        self.assertEqual({f"#{c}" for c in expected}, set(palettes.resolve(spec).values()))
+        self.assertIn(b"#010409", files[self.lib.paths["com.system76.CosmicTerm"]])
+        self.assertIn(b"#4493f8", files[self.lib.paths["folder-download"]])
+        self.assertIn(b"#1f6feb", files[self.lib.paths["folder-search"]])
+        spec["overrides"] = {"Slate": "#123456"}
+        self.assertIn(b"#123456", self.lib.files(draft)[1][self.lib.paths["folder-download"]])

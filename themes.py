@@ -41,6 +41,17 @@ BASE_INKS = dict(
 )
 
 
+def fine_lines():
+    """Share the folder cover and page border across the matching badges."""
+    parts = tomllib.loads((ASSETS / "fineline.toml").read_text())
+    for group, detail in parts["icons"].items():
+        for key in group.split():
+            yield (
+                key,
+                detail.replace("@folder", parts["folder"]).replace("@page", parts["page"]),
+            )
+
+
 def read_asset(name):
     return json.loads((ASSETS / name).read_text())
 
@@ -65,9 +76,10 @@ class Library:
     """One picker controls each group of aliases and related status icons."""
 
     def __init__(self):
-        palettes = read_asset("palettes.json")
-        self.families = {name: spec["family"] for name, spec in palettes.items()}
-        self.art = render_catalog(palettes)
+        sources = read_asset("palettes.json")
+        inks = BASE_INKS | {k: palettes.ARC[k] for k in palettes.DETAILS}
+        self.families = {name: spec["family"] for name, spec in sources.items()}
+        self.art = render_catalog(sources)
         self.meta = (ASSETS / "index.theme").read_text()
         self.paths = {}
         self.groups = {}
@@ -85,14 +97,39 @@ class Library:
 
         self.extras = {}
         self.extra_roles = {}
-        for group, designs in tomllib.loads((ASSETS / "alternates.toml").read_text()).items():
+        alternates = tomllib.loads((ASSETS / "alternates.toml").read_text())
+        for group, drawing in fine_lines():
+            alternates.setdefault(group, {})["Fine line"] = drawing
+        for group, designs in alternates.items():
             self.extras[group] = {}
             for name, template in designs.items():
-                body = template.format(**BASE_INKS).strip()
+                body = template.format(**inks).strip()
                 self.extras[group][name] = (SVG_HEADER + body + "</svg>").encode()
                 self.extra_roles[group, name] = list(
                     dict.fromkeys(re.findall(r"\{(\w+)\}", template))
                 )
+
+        # Compare the representative drawings across every base theme. A single
+        # coincidentally matching design does not make two icons interchangeable.
+        signatures = {}
+        for key in self.groups:
+            signature = tuple(art[key] for art in self.art.values())
+            signatures.setdefault(signature, []).append(key)
+        self.matches = {}
+        for peers in signatures.values():
+            if len(peers) < 2:
+                continue
+            peers.sort()
+            for key in peers:
+                self.matches[key] = peers
+            # Share standalone shapes in both directions, keeping distinct
+            # same-name variants (e.g. empty/full trash) specific to each icon.
+            for source in peers:
+                for name, svg in self.extras.get(source, {}).items():
+                    for key in peers:
+                        if name not in self.extras.setdefault(key, {}):
+                            self.extras[key][name] = svg
+                            self.extra_roles[key, name] = self.extra_roles[source, name]
 
     def artwork(self, group, design, alias=None):
         """Individual designs replace all aliases of a static icon."""
@@ -173,6 +210,11 @@ class Library:
             )
         ):
             raise ValueError("Invalid theme selection.")
+        separate = draft.get("separate", [])
+        if not isinstance(separate, list) or any(
+            not isinstance(k, str) or k not in self.matches for k in separate
+        ):
+            raise ValueError("Invalid matching icon group.")
         if "globalPalette" in draft:
             palettes.validate(draft["globalPalette"])
         colors = draft.get("colors", {})
@@ -221,7 +263,9 @@ class Library:
             palette = original if spec["theme"] == "Original" else tones(spec["theme"])
         elif global_colors:
             palette = [
-                global_colors[role].encode()
+                global_colors[
+                    role if role in global_colors else palettes.DETAILS[role]
+                ].encode()
                 for role in self.roles(group, draft["picks"][group])
             ]
         else:

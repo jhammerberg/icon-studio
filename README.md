@@ -40,13 +40,17 @@ Each mix includes 179 SVGs. Related states such as battery levels share one pick
 
 The grid shows a single card for designs that share a silhouette. Use **Source** to select any of the original 30 theme versions, including color variations grouped under the same card. Your existing mixes retain their exact selections.
 
-Individual designs such as **Spiral** for text files and **Abacus** for Calculator work with global palettes and custom colors. They apply only to the selected icon and its aliases. Pick a full theme in **Source** to enable category-wide changes.
+Individual designs such as **Spiral** for text files and **Abacus** for Calculator work with global palettes and custom colors. They apply to the current selection and its aliases. Pick a full theme in **Source** to enable category-wide changes.
+
+**Edit matching icons together** is on by default for entries with identical SVGs across every base theme. Shape, palette and swatch edits update the listed entries in one undo step. Uncheck it for independent edits across that group. This setting is saved per mix. Relinking preserves differences until you edit or choose **Match this icon** to copy its shape and overrides. Global palette roles still follow each entry’s context. Explicit category and theme actions keep their own scope. Filename aliases and device states remain together.
 
 ## Global colors
 
 The default **COSMIC** palette follows the current light or dark theme. Icon Studio reads the accent, extended colors, success, warning, background and foreground from the COSMIC settings under `$XDG_CONFIG_HOME/cosmic` (usually `~/.config/cosmic`). Missing values use built-in defaults. The editor checks for changes on focus and every ten seconds while visible.
 
 - **Vivid**, **Tonal**, and **Classic** suggest different combinations based on the current accent. Pick a swatch to change a role across the theme. Switching presets resets those global edits. Undo restores them.
+- **GitHub Dark** uses 11 fixed colors from Zed. Accent blue colors folders, focus blue highlights search, and off-white keeps panel symbols visible on dark backgrounds. Global swatches and individual overrides remain editable.
+- **Arc** uses 16 fixed swatches sampled from an Arc icon preview. **Apply fine lines** selects the matching drawings in one undoable step while keeping individual color overrides. You can also choose **Fine line** under **Source** for a single icon with any palette. The drawings are original SVGs in `assets/fineline.toml`.
 - **Icon override** lets you keep a single app's original colors or borrow a different theme's palette. Changing just one hex field overrides only that color. **Use global** removes that icon's exceptions. A dot in the sidebar marks overrides.
 - **Original colors** disables global recoloring. Existing installed mixes from older versions reopen in this mode.
 

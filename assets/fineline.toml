@@ -1,0 +1,76 @@
+# Drawings on a 32-unit grid. Keep strokes centered inside the canvas.
+folder = '''
+<path fill="{Paper}" stroke="{Rule}" stroke-width=".4" d="M2.5 10V6H5V4H14V6H29V10Z"/>
+<path fill="{Accent}" stroke="{Edge}" stroke-width=".25" d="M1 8.5H31V28H1Z"/>
+'''
+page = '''<path fill="{Paper}" stroke="{Rule}" stroke-width=".45" d="M5 1.5H27V30.5H5Z"/>'''
+
+[icons]
+"folder com.system76.CosmicFiles" = "@folder"
+folder-open = '''
+<path fill="{Paper}" stroke="{Rule}" stroke-width=".4" d="M3 26V6H5V4H14V6H29V26Z"/>
+<path fill="{Accent}" stroke="{Edge}" stroke-width=".3" d="M.5 11H31.5L30 28H2Z"/>
+'''
+folder-download = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" d="M14 13H18V18H21L16 23L11 18H14Z"/>'''
+folder-documents = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" d="M12 13H17L20 16V23H12ZM17 13V16H20"/>'''
+folder-pictures = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" d="M10 15H13L14 13H18L19 15H22V22H10Z"/>
+<circle cx="16" cy="18" r="2.5" fill="{Accent}" stroke="{Edge}" stroke-width=".4"/>'''
+folder-music = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" d="M14 21V13H21V20H20V15H15V21Z"/>
+<g fill="{Badge}" stroke="{Edge}" stroke-width=".4"><ellipse cx="13" cy="21" rx="2" ry="1.6"/><ellipse cx="19" cy="20" rx="2" ry="1.6"/></g>'''
+folder-videos = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" d="M12 13H20V23H12Z"/>
+<path stroke="{Accent}" stroke-width="1" stroke-dasharray="1 .7" d="M13 13.3V23M19 13.3V23"/>'''
+folder-templates = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" fill-rule="evenodd" d="M11 12V23H22ZM13 17V21H17Z"/>'''
+folder-publicshare = '''@folder
+<path fill="none" stroke="{Edge}" d="M18 14L13 18L18 22"/>
+<g fill="{Badge}" stroke="{Edge}" stroke-width=".4"><circle cx="18" cy="14" r="1.8"/><circle cx="13" cy="18" r="1.8"/><circle cx="18" cy="22" r="1.8"/></g>'''
+user-home = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" d="M11 17L16 13L21 17H20V22H12V17Z"/>'''
+folder-remote = '''@folder
+<path fill="{Badge}" stroke="{Edge}" stroke-width=".4" d="M12 22a3 3 0 0 1 0-6 4 4 0 0 1 8 1 2.5 2.5 0 0 1 0 5Z"/>'''
+"folder-search system-search edit-find com.system76.CosmicLauncher" = '''
+<path fill="{Paper}" stroke="{Rule}" stroke-width=".4" d="M2.5 10V6H5V4H14V6H29V10Z"/>
+<path fill="{Warm}" stroke="{Ink}" stroke-width=".25" d="M1 8.5H31V28H1Z"/>
+<g fill="none" stroke="{Graphite}" opacity=".55" stroke-width="1.5"><circle cx="17.5" cy="16.5" r="3"/><path d="M15.4 18.6L11 23"/></g>'''
+"com.system76.CosmicTerm" = '''
+<path fill="{Steel}" stroke="{Graphite}" stroke-width=".45" d="M1 5H31V27H1Z"/>
+<path fill="{Graphite}" d="M1 5H31V8H1Z"/>
+<path stroke="{Panel}" stroke-width="1.2" fill="none" d="M3 6.5H4M5 13L9 16L5 19M11 19H17"/>'''
+"org.gnome.SystemMonitor" = '''
+<path fill="{Silver}" stroke="{Rule}" stroke-width=".45" d="M13 22H19V28H23V29H9V28H13Z"/>
+<path fill="{Graphite}" d="M1 3H31V23H1Z"/><path fill="{Screen}" d="M2.5 4.5H29.5V21.5H2.5Z"/>
+<path stroke="{Panel}" fill="none" stroke-width="1.15" d="M4 14H10L13 8L17 18L20 12L22 14H28"/>'''
+"user-desktop preferences-displays" = '''
+<path fill="{Paper}" stroke="{Rule}" stroke-width=".45" d="M13 22H19V28H23V29H9V28H13Z"/>
+<path fill="{Ink}" d="M1 3H31V23H1Z"/><path fill="{Screen}" d="M2.5 4.5H29.5V21.5H2.5Z"/>
+<path fill="{Paper}" opacity=".7" fill-rule="evenodd" d="M2.5 8V21.5H16ZM5 14V19H10Z"/>'''
+"com.system76.CosmicSettings com.system76.CosmicInitialSetup" = '''
+<g fill="{Silver}" stroke="{Rule}" stroke-width=".5"><path d="M13 2H19V5L22 6.3L24 4.3L28 8.3L26 10.3L27 13H30V19H27L26 22L28 24L24 28L22 26L19 27V30H13V27L10 26L8 28L4 24L6 22L5 19H2V13H5L6 10L4 8L8 4L10 6L13 5Z"/>
+<circle cx="16" cy="16" r="8" fill="{Paper}"/><circle cx="16" cy="16" r="4.5" fill="{Panel}"/></g>'''
+text-plain = '''@page
+<path stroke="{Badge}" stroke-width=".55" stroke-dasharray="3 .45 1 .5" d="M8 7H19M8 8.5H24M8 10H15M8 13H21M8 14.5H17M8 16H23M8 17.5H15M8 20.5H24M8 22H20M8 23.5H24M8 25H17"/>'''
+"com.system76.CosmicEdit" = '''@page
+<path stroke="{Code}" stroke-width=".8" stroke-dasharray="4 .6 2 .5" d="M8 6H21M8 8H23M8 10H16M8 14H18M8 16H14M8 20H13M8 22H12"/>
+<path fill="{Ink}" d="M14 27L15 22L27 10L31 14L19 26Z"/><path fill="{Warm}" d="M15 22L25 12L29 16L19 26Z"/>'''
+"com.system76.CosmicAppLibrary" = '''
+<path fill="{Accent}" d="M3 3H15V15H3Z"/><path fill="{Sky}" d="M17 3H29V15H17Z"/>
+<path fill="{Steel}" d="M3 17H15V29H3Z"/><path fill="{Warm}" d="M17 17H29V29H17Z"/>'''
+"com.system76.CosmicPlayer" = '''
+<path fill="{Ink}" d="M5 5H27V27H5Z"/><circle fill="{Lemon}" stroke="{Graphite}" stroke-width="2" cx="16" cy="16" r="12"/>
+<path fill="{Ink}" d="M13 10L22 16L13 22Z"/>'''
+"org.gnome.DiskUtility" = '''
+<path fill="{Silver}" stroke="{Rule}" stroke-width=".5" d="M5 2H27V30H5Z"/>
+<circle fill="{Paper}" stroke="{Rule}" stroke-width=".5" cx="16" cy="19" r="8"/>
+<circle fill="{Rule}" cx="16" cy="19" r="3"/><path fill="{Ink}" d="M8 5H19V11H8Z"/>
+<path stroke="{Paper}" stroke-width=".6" d="M9 7H17M9 9H14"/>'''
+"user-trash" = '''
+<path fill="{Steel}" stroke="{Graphite}" stroke-width=".6" d="M4 6H28L25 30H7Z"/><path fill="{Graphite}" d="M4 6L6 2H26L28 6Z"/>
+<path stroke="{Paper}" stroke-width="1" d="M11 11L12 25M16 11V25M21 11L20 25"/>'''
+"user-trash-full" = '''
+<path fill="{Steel}" stroke="{Graphite}" stroke-width=".6" d="M4 6H28L25 30H7Z"/><path fill="{Graphite}" d="M4 6L6 2H26L28 6Z"/>
+<path fill="{Paper}" d="M7 6L11 1L16 5L22 2L25 6ZM11 15H21V22H11Z"/>'''

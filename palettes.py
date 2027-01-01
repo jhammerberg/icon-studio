@@ -6,7 +6,72 @@ import re
 from pathlib import Path
 
 ROLES = ("Accent", "Sky", "Success", "Warm", "Steel", "Ink", "Paper", "Panel")
-MODES = ("COSMIC", "Vivid", "Tonal", "Classic", "Original")
+MODES = ("COSMIC", "Vivid", "Tonal", "Classic", "Arc", "GitHub Dark", "Original")
+# Solid fills sampled from the Arc reference sheet. Extra detail roles
+# inherit ordinary palette colors when using the fine-line set elsewhere.
+ARC = {
+    "Accent": "#6ba4e7",
+    "Sky": "#55c1ec",
+    "Success": "#c1f472",
+    "Warm": "#ff991c",
+    "Steel": "#636a78",
+    "Ink": "#4c5263",
+    "Paper": "#fafafa",
+    "Panel": "#ffffff",
+    "Badge": "#5b8cc5",
+    "Edge": "#4b73a2",
+    "Rule": "#d0d6e3",
+    "Screen": "#5294e2",
+    "Code": "#2095f2",
+    "Silver": "#eff0f1",
+    "Graphite": "#444953",
+    "Lemon": "#fff669",
+}
+# Keep the Zed swatches independent of the active COSMIC accent.
+GITHUB_DARK = {
+    "Black": "#010409",
+    "Background": "#0d1117",
+    "Elevated": "#151b23",
+    "Slate": "#212830",
+    "Border": "#3d444d",
+    "Muted": "#656c76",
+    "Light gray": "#9198a1",
+    "Off-white": "#f0f6fc",
+    "White": "#ffffff",
+    "Accent": "#4493f8",
+    "Focus": "#1f6feb",
+}
+# The editor and installer share these assignments, including fine-line details.
+ROLE_MAPS = {
+    "GitHub Dark": {
+        "Accent": "Accent",
+        "Sky": "Light gray",
+        "Success": "White",
+        "Warm": "Focus",
+        "Steel": "Muted",
+        "Ink": "Black",
+        "Paper": "Off-white",
+        "Panel": "Off-white",
+        "Badge": "Slate",
+        "Edge": "Elevated",
+        "Rule": "Border",
+        "Screen": "Background",
+        "Code": "Focus",
+        "Silver": "Light gray",
+        "Graphite": "Background",
+        "Lemon": "Accent",
+    }
+}
+DETAILS = {
+    "Badge": "Ink",
+    "Edge": "Ink",
+    "Rule": "Steel",
+    "Screen": "Accent",
+    "Code": "Accent",
+    "Silver": "Paper",
+    "Graphite": "Ink",
+    "Lemon": "Warm",
+}
 COLOR = re.compile(r"#[0-9a-fA-F]{6}")
 
 
@@ -91,15 +156,24 @@ def suggestions(root=None):
             panel,
         ),
     }
-    return {"mode": mode, "detected": bool(accent), "choices": choices}
+    choices["Arc"] = ARC.copy()
+    choices["GitHub Dark"] = GITHUB_DARK.copy()
+    return {
+        "mode": mode,
+        "detected": bool(accent),
+        "choices": choices,
+        "details": DETAILS,
+        "roleMaps": ROLE_MAPS,
+    }
 
 
 def validate(spec):
     if not isinstance(spec, dict) or spec.get("mode") not in MODES:
         raise ValueError("Unknown global palette.")
+    allowed = {"Arc": ARC, "GitHub Dark": GITHUB_DARK}.get(spec["mode"], ROLES)
     edits = spec.get("overrides", {})
     if not isinstance(edits, dict) or any(
-        role not in ROLES or not isinstance(color, str) or not COLOR.fullmatch(color)
+        role not in allowed or not isinstance(color, str) or not COLOR.fullmatch(color)
         for role, color in edits.items()
     ):
         raise ValueError("Invalid global color.")
@@ -108,7 +182,11 @@ def validate(spec):
 def resolve(spec):
     if not spec or spec["mode"] == "Original":
         return {}
-    return suggestions()["choices"][spec["mode"]] | spec.get("overrides", {})
+    mode = spec["mode"]
+    colors = suggestions()["choices"][mode] | spec.get("overrides", {})
+    if mode in ROLE_MAPS:
+        return {role: colors[name] for role, name in ROLE_MAPS[mode].items()}
+    return colors
 
 
 def roles(key, section, family, colors, svg):

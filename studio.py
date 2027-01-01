@@ -36,6 +36,7 @@ def library():
             "label": LIB.labels[key],
             "category": LIB.sections[key],
             "keys": aliases,
+            "matches": LIB.matches.get(key, []),
             "shapes": LIB.shapes(key),
             "roles": {t: LIB.roles(key, t) for t in [*LIB.art, *LIB.extras.get(key, {})]},
             "choices": {

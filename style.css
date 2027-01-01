@@ -412,6 +412,35 @@ dialog::backdrop {
   height: auto;
   flex-shrink: 0;
 }
+#matches:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+#matches label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--mint);
+}
+#together {
+  accent-color: var(--mint);
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+#peers {
+  flex: 1 1 220px;
+  font-size: 13px;
+}
+#syncMatch {
+  padding: 6px 10px;
+  font-size: 13px;
+}
 .paint {
   display: flex;
   align-items: center;
@@ -512,7 +541,7 @@ dialog::backdrop {
   padding: 4px 6px;
   color: #9acde0;
 }
-.global .row button:disabled {
+#restore:disabled {
   visibility: hidden;
 }
 .global button.active {
@@ -523,7 +552,7 @@ dialog::backdrop {
 #schemes,
 #roles {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 9px;
   margin: 10px 0;
 }
@@ -546,10 +575,14 @@ dialog::backdrop {
 }
 .strip svg {
   width: clamp(6px, 1vw, 15px);
+  min-width: 0;
 }
 #roles {
   grid-template-columns: repeat(8, minmax(0, 1fr));
   margin: 14px 0 8px;
+}
+#roles:has(label:nth-child(11):last-child) {
+  grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
 }
 #roles[hidden] {
   display: none;
@@ -608,4 +641,17 @@ dialog::backdrop {
   .global {
     padding: 9px;
   }
+}
+#fine {
+  background: #203d46;
+  border-color: #427985;
+  color: #c6f3ff;
+}
+#fine:disabled {
+  opacity: 0.85;
+  background: transparent;
+  border-color: transparent;
+}
+.global .row {
+  flex-wrap: wrap;
 }

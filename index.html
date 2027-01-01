@@ -75,6 +75,7 @@
           <div id="roles"></div>
           <div class="row">
             <small id="exceptions"></small><span class="spacer"></span
+            ><button id="fine" hidden>Apply fine-line shapes</button
             ><button id="restore">Reset palette</button>
           </div>
         </section>
@@ -85,6 +86,19 @@
           </div>
           <span class="spacer"></span><button id="undo" disabled>↶ Undo</button
           ><button id="redo" disabled>↷ Redo</button>
+        </div>
+        <div id="matches" hidden>
+          <label
+            ><input type="checkbox" id="together" /> Edit matching icons
+            together</label
+          >
+          <small id="peers"></small>
+          <button
+            id="syncMatch"
+            title="Copy this shape and color overrides to the group"
+          >
+            Match this icon
+          </button>
         </div>
         <div class="paint">
           <div id="large"></div>
