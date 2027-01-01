@@ -32,6 +32,7 @@ class ThemeTests(unittest.TestCase):
                     self.assertNotIn(b"{", svg)
 
     def test_mixed_install_and_draft_round_trip(self):
+        self.draft["globalPalette"] = {"mode": "Original"}
         names = list(self.library.art)
         for i, group in enumerate(self.library.groups):
             self.draft["picks"][group] = names[i % len(names)]

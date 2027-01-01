@@ -36,6 +36,22 @@ The editor saves your draft automatically. Open **My themes** to revisit a mix. 
 
 Each mix includes 179 SVGs. Related states such as battery levels share one picker. Third-party app icons use system fallbacks. COSMIC may recolor panel symbols or cache icons until your next sign-in.
 
+## Shape choices
+
+The grid shows a single card for designs that share a silhouette. Use **Source** to select any of the original 30 theme versions, including color variations grouped under the same card. Your existing mixes retain their exact selections.
+
+Individual designs such as **Spiral** for text files and **Abacus** for Calculator work with global palettes and custom colors. They apply only to the selected icon and its aliases. Pick a full theme in **Source** to enable category-wide changes.
+
+## Global colors
+
+The default **COSMIC** palette follows the current light or dark theme. Icon Studio reads the accent, extended colors, success, warning, background and foreground from the COSMIC settings under `$XDG_CONFIG_HOME/cosmic` (usually `~/.config/cosmic`). Missing values use built-in defaults. The editor checks for changes on focus and every ten seconds while visible.
+
+- **Vivid**, **Tonal**, and **Classic** suggest different combinations based on the current accent. Pick a swatch to change a role across the theme. Switching presets resets those global edits. Undo restores them.
+- **Icon override** lets you keep a single app's original colors or borrow a different theme's palette. Changing just one hex field overrides only that color. **Use global** removes that icon's exceptions. A dot in the sidebar marks overrides.
+- **Original colors** disables global recoloring. Existing installed mixes from older versions reopen in this mode.
+
+The preview updates automatically. Installed SVG files are snapshots. Reinstall your mix to pick up new desktop colors. Nothing changes the COSMIC settings themselves.
+
 ## Local files
 
 | Item | Default location |
@@ -54,8 +70,9 @@ Run the tests in isolated temporary directories with
 uv run --locked python -m unittest -v
 ```
 
-- `studio.py` serves the browser UI on the loopback interface. `themes.py` renders the catalog, validates drafts, and installs themes.
+- `studio.py` serves the browser UI on the loopback interface. `themes.py` renders the catalog, validates drafts, and installs themes. `palettes.py` builds color suggestions and maps icon layers to roles.
 - `index.html`, `style.css`, and `ui.js` are the browser interface. Edit and reload directly.
+- `assets/alternates.toml` contains individual designs keyed by picker group. Its SVG fragments use named color roles.
 - `assets/shapes.toml` contains reusable SVG fragments. Each numbered placeholder references a zero-based color slot in `assets/palettes.json`. A dash marks an unused slot.
 - `assets/variants.json` assigns shapes to themes and aliases. `assets/groups.json` controls picker labels, linked files, and dock order. Keep the group IDs stable for saved drafts.
 - `assets/index.theme` is the freedesktop theme manifest template.

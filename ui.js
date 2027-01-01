@@ -6,7 +6,6 @@ let catalog,
   session,
   draft,
   key,
-  filter = "All",
   past = [],
   future = [],
   timer,
@@ -32,10 +31,122 @@ const original = (iconKey, theme) =>
 function tones(iconKey, theme) {
   return [...new Set(original(iconKey, theme).match(hex) || [])];
 }
+// Automatic palettes stay tied to COSMIC. Only edited roles are saved.
+let desktop;
+function currentPalette() {
+  const spec = draft.globalPalette;
+  if (!spec || spec.mode === "Original") return null;
+  return { ...desktop.choices[spec.mode], ...spec.overrides };
+}
+function selectScheme(mode) {
+  change(() => {
+    draft.globalPalette = { mode };
+  });
+}
+function previewSwatches(colors) {
+  const strip = tag("span", "", "strip");
+  for (const color of Object.values(colors)) {
+    const chip = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    chip.setAttribute("width", 14);
+    chip.setAttribute("height", 16);
+    const rect = document.createElementNS(chip.namespaceURI, "rect");
+    rect.setAttribute("width", "100%");
+    rect.setAttribute("height", "100%");
+    rect.setAttribute("fill", color);
+    chip.append(rect);
+    strip.append(chip);
+  }
+  return strip;
+}
+function globalPanel() {
+  const mode = draft.globalPalette?.mode || "Original",
+    colors = currentPalette();
+  $("source").textContent = desktop.detected
+    ? "From COSMIC · " + desktop.mode
+    : "Built-in fallback · " + desktop.mode;
+  $("schemes").replaceChildren();
+  const descriptions = {
+    COSMIC: "Desktop accent and system colors",
+    Vivid: "Bright hues from your accent",
+    Tonal: "Cool variations of your accent",
+    Classic: "Blue or accent folders, charcoal and orange",
+  };
+  for (const [name, scheme] of Object.entries(desktop.choices)) {
+    const b = button(
+      descriptions[name],
+      () => selectScheme(name),
+      mode === name ? "scheme active" : "scheme",
+    );
+    b.setAttribute("aria-label", name + " palette");
+    b.setAttribute("aria-pressed", mode === name);
+    b.append(
+      tag("span", name),
+      previewSwatches(mode === name ? colors : scheme),
+    );
+    $("schemes").append(b);
+  }
+  $("native").classList.toggle("active", !colors);
+  $("native").onclick = () => selectScheme("Original");
+  $("roles").replaceChildren();
+  $("roles").hidden = !colors;
+  for (const [role, value] of Object.entries(colors || {})) {
+    const edited = draft.globalPalette.overrides?.[role];
+    const label = tag("label", "", edited ? "edited" : "");
+    const input = tag("input");
+    input.type = "color";
+    input.value = value;
+    input.title = role + " · " + value;
+    input.setAttribute("aria-label", "Global " + role);
+    input.onchange = () =>
+      change(() => {
+        const overrides = (draft.globalPalette.overrides ??= {});
+        if (input.value === desktop.choices[mode][role]) delete overrides[role];
+        else overrides[role] = input.value;
+      });
+    label.append(input, tag("span", role));
+    $("roles").append(label);
+  }
+  $("restore").disabled = !Object.keys(draft.globalPalette?.overrides || {})
+    .length;
+  $("restore").onclick = () => selectScheme(mode);
+  const count = Object.keys(draft.colors || {}).length;
+  $("exceptions").textContent =
+    (count ? count + " icon override" + (count === 1 ? "" : "s") + " · " : "") +
+    (colors
+      ? "Select a swatch to customize. Reinstall to update installed icons."
+      : "Each design uses its own colors.");
+}
+async function refreshPalette() {
+  if (document.hidden || dialog.open) return;
+  try {
+    const result = await fetch("/palettes");
+    if (!result.ok) return;
+    const next = await result.json();
+    if (JSON.stringify(next) !== JSON.stringify(desktop)) {
+      if (next.mode !== desktop.mode) {
+        $("dock").classList.toggle("light", next.mode === "Light");
+        $("light").textContent =
+          next.mode === "Light" ? "Dark dock" : "Light dock";
+      }
+      desktop = next;
+      draw();
+    }
+  } catch {
+    status("Reopen Icon Studio to reconnect", true);
+  }
+}
+
 function painted(iconKey, theme) {
   const spec = draft.colors?.[iconKey] || {},
     source = tones(iconKey, theme);
-  const palette = spec.theme ? tones(iconKey, spec.theme) : source;
+  const global = currentPalette();
+  const palette = spec.theme
+    ? spec.theme === "Original"
+      ? source
+      : tones(iconKey, spec.theme)
+    : global
+      ? catalog.icons[iconKey].roles[theme].map((role) => global[role])
+      : source;
   return source.map((c, i) => spec.slots?.[i] || palette[i] || c);
 }
 function paintXml(iconKey, theme) {
@@ -55,7 +166,10 @@ function paintPanel() {
   const theme = draft.picks[key],
     spec = draft.colors?.[key] || {};
   const menu = $("palette");
-  menu.replaceChildren(new Option("Original colors", ""));
+  menu.replaceChildren(
+    new Option("Follow global", ""),
+    new Option("Original colors", "Original"),
+  );
   for (const family of ["Classic", "Vivid", "Tonal"]) {
     const g = tag("optgroup");
     g.label = family;
@@ -124,6 +238,11 @@ function paintPanel() {
     field.onkeydown = (e) => {
       if (e.key === "Enter") field.blur();
     };
+    if (!spec.theme && currentPalette()) {
+      const role = catalog.icons[key].roles[theme][i];
+      pair.title = spec.slots?.[i] ? "Custom " + role : role + " · inherited";
+      if (spec.slots?.[i]) pair.classList.add("manual");
+    }
     pair.append(picker, field);
     $("colors").append(pair);
   });
@@ -196,7 +315,7 @@ function autosave() {
 }
 function pick(iconKey) {
   key = iconKey;
-  filter = "All";
+
   draw();
 }
 function change(action) {
@@ -227,8 +346,7 @@ function apply(scope, theme = draft.picks[key]) {
     draft.colors ??= {};
     for (const iconKey of targets) {
       draft.picks[iconKey] = theme;
-      if (spec) draft.colors[iconKey] = clone(spec);
-      else delete draft.colors[iconKey];
+      if (spec && !draft.colors[iconKey]) draft.colors[iconKey] = clone(spec);
     }
   });
 }
@@ -267,6 +385,8 @@ function sidebar() {
         key === iconKey ? "active" : "",
       );
       control.append(icon(iconKey), tag("span", item.label));
+      if (draft.colors?.[iconKey])
+        control.append(tag("span", "•", "override-dot"));
       nav.append(control);
     }
   }
@@ -280,8 +400,13 @@ function draw() {
     chosen = draft.picks[key];
   $("target").textContent = item.label;
   $("category").textContent = item.category + "  /  " + chosen;
+  $("group").disabled = $("all").disabled = !(chosen in catalog.themes);
   $("group").title = "Use " + chosen + " for " + item.category.toLowerCase();
   $("all").title = "Use " + chosen + " as the base for every icon";
+  if (!(chosen in catalog.themes)) {
+    $("group").title = $("all").title =
+      "Choose a full theme from the source menu to apply it across icons.";
+  }
   $("dock").replaceChildren();
   for (const iconKey of catalog.dock) {
     let control = button(
@@ -296,34 +421,49 @@ function draw() {
     control.append(icon(iconKey));
     $("dock").append(control);
   }
+  globalPanel();
   paintPanel();
   sidebar();
   drawChoices(item, chosen);
 }
 function drawChoices(item, chosen) {
-  $("filters").replaceChildren();
-  for (const family of ["All", "Classic", "Vivid", "Tonal"]) {
-    const control = button(
-      family,
-      () => {
-        filter = family;
-        draw();
-      },
-      family === filter ? "active" : "",
-    );
-    control.textContent = family;
-    $("filters").append(control);
+  // A saved draft may use any member of the shape group. Keep that exact
+  // source selected so opening the editor never changes the installed colors.
+  const source = $("sourceDesign");
+  source.replaceChildren();
+  for (const family of ["Individual designs", "Classic", "Vivid", "Tonal"]) {
+    const options = tag("optgroup");
+    options.label = family;
+    for (const design of Object.keys(item.choices)) {
+      if ((catalog.themes[design] || "Individual designs") === family)
+        options.append(new Option(design, design));
+    }
+    if (options.childElementCount) source.append(options);
   }
+  source.value = chosen;
+  source.onchange = () => apply("single", source.value);
+  $("shapeTotal").textContent =
+    item.shapes.length === 1 ? "1 shape" : item.shapes.length + " shapes";
   $("choices").replaceChildren();
-  for (const [theme, family] of Object.entries(catalog.themes)) {
-    if (filter !== "All" && filter !== family) continue;
+  for (const designs of item.shapes) {
+    const selected = designs.includes(chosen);
+    const design = selected ? chosen : designs[0];
     const control = button(
-      theme,
-      () => apply("single", theme),
-      "card" + (theme === chosen ? " active" : ""),
+      design,
+      () => apply("single", design),
+      "card" + (selected ? " active" : ""),
     );
-    control.setAttribute("aria-pressed", theme === chosen);
-    control.append(icon(key, theme), tag("span", theme), tag("small", family));
+    control.setAttribute("aria-pressed", selected);
+    control.title = designs.join(", ");
+    const caption =
+      designs.length > 1
+        ? designs.length + " themes"
+        : catalog.themes[design] || "Individual";
+    control.append(
+      icon(key, design),
+      tag("span", design),
+      tag("small", caption),
+    );
     $("choices").append(control);
   }
   $("count").textContent =
@@ -335,7 +475,14 @@ function drawChoices(item, chosen) {
 async function start() {
   catalog = window.catalog;
   session = window.initial;
+  desktop = session.palettes;
   draft = session.draft;
+  draft.globalPalette ??= { mode: "COSMIC" };
+  setInterval(refreshPalette, 10000);
+  window.addEventListener("focus", refreshPalette);
+  $("dock").classList.toggle("light", desktop.mode === "Light");
+  $("light").textContent =
+    desktop.mode === "Light" ? "Dark dock" : "Light dock";
   key = catalog.dock[2];
   draw();
   status("Draft saved");
@@ -366,7 +513,6 @@ function openThemes() {
   function load(mix) {
     change(() => {
       draft = clone(mix);
-      filter = "All";
     });
     dialog.close();
   }
@@ -378,6 +524,7 @@ function openThemes() {
   const control = button("New theme", () =>
     load({
       name: "",
+      globalPalette: { mode: "COSMIC" },
       picks: Object.fromEntries(
         Object.keys(catalog.icons).map((iconKey) => [iconKey, "Paper"]),
       ),

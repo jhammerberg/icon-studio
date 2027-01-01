@@ -65,6 +65,19 @@
           </div>
           <div id="dock"></div>
         </section>
+        <section class="global" aria-label="Global palette">
+          <div class="row">
+            <strong>Global palette</strong><small id="source"></small
+            ><span class="spacer"></span
+            ><button id="native">Original colors</button>
+          </div>
+          <div id="schemes"></div>
+          <div id="roles"></div>
+          <div class="row">
+            <small id="exceptions"></small><span class="spacer"></span
+            ><button id="restore">Reset palette</button>
+          </div>
+        </section>
         <div class="row title">
           <div>
             <small id="category"></small>
@@ -76,17 +89,23 @@
         <div class="paint">
           <div id="large"></div>
           <label
-            >Color palette<select
+            >Icon override<select
               id="palette"
               aria-label="Color palette"
             ></select
           ></label>
           <div id="colors"></div>
-          <button id="reset">Reset colors</button>
+          <button id="reset">Use global</button>
         </div>
         <div class="row toolbar">
-          <strong>Shape</strong>
-          <div id="filters"></div>
+          <strong id="shapeTotal">Shapes</strong>
+          <label class="sourceDesign"
+            >Source
+            <select
+              id="sourceDesign"
+              title="Select any original theme or individual design"
+            ></select
+          ></label>
           <span class="spacer"></span
           ><button
             id="group"

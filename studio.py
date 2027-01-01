@@ -10,6 +10,7 @@ import urllib.request
 import webbrowser
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
+import palettes
 from themes import ICONS, ROOT, STATE, Library, save
 
 HOST = "127.0.0.1"
@@ -35,7 +36,12 @@ def library():
             "label": LIB.labels[key],
             "category": LIB.sections[key],
             "keys": aliases,
-            "choices": {theme: asset(files[key]) for theme, files in LIB.art.items()},
+            "shapes": LIB.shapes(key),
+            "roles": {t: LIB.roles(key, t) for t in [*LIB.art, *LIB.extras.get(key, {})]},
+            "choices": {
+                theme: asset(LIB.artwork(key, theme))
+                for theme in [*LIB.art, *LIB.extras.get(key, {})]
+            },
         }
         for key, aliases in LIB.groups.items()
     }
@@ -104,15 +110,31 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply((ROOT / f).read_bytes(), kind)
         if self.path == "/library":
             return self.reply(self.server.catalog, "text/javascript", packed=True)
+        if self.path == "/palettes":
+            return self.reply(palettes.suggestions())
         if self.path == "/session.js":
             return self.reply(
                 b"window.initial="
-                + json.dumps({"token": TOKEN, "draft": LIB.draft(), "mixes": mixes()}).encode()
+                + json.dumps(
+                    {
+                        "token": TOKEN,
+                        "draft": LIB.draft(),
+                        "mixes": mixes(),
+                        "palettes": palettes.suggestions(),
+                    }
+                ).encode()
                 + b";",
                 "text/javascript",
             )
         if self.path == "/session":
-            return self.reply({"token": TOKEN, "draft": LIB.draft(), "mixes": mixes()})
+            return self.reply(
+                {
+                    "token": TOKEN,
+                    "draft": LIB.draft(),
+                    "mixes": mixes(),
+                    "palettes": palettes.suggestions(),
+                }
+            )
         if self.path == "/health":
             self.server.last = time.monotonic()
             return self.reply({"app": "Icon Studio"})
